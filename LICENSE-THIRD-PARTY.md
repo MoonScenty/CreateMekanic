@@ -17,6 +17,9 @@ Forked from Create rather than extended:
   against its own behaviour, so forking the one requires the other.
 - `CMStress`, `CMConfigs` - modelled on Create's `CStress` and `AllConfigs`. Create does not let
   other mods write into its own stress config, so an addon has to keep one of its own.
+- `VatBlock`, `VatBlockEntity` - Create's `MechanicalMixerBlock` and `MechanicalMixerBlockEntity`,
+  trimmed to the processing loop and changed to look up and apply Mekanism recipes against the
+  basin instead of Create's basin recipes.
 
 Create's code is MIT; only its `assets/` are reserved.
 

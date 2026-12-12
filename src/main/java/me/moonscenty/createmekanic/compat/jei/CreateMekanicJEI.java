@@ -10,6 +10,7 @@ import com.simibubi.create.compat.jei.category.CreateRecipeCategory;
 import com.simibubi.create.compat.jei.category.CreateRecipeCategory.Info;
 
 import me.moonscenty.createmekanic.CreateMekanic;
+import me.moonscenty.createmekanic.compat.jei.category.CombiningCategory;
 import me.moonscenty.createmekanic.compat.jei.category.CompressingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.EnrichingCategory;
 import me.moonscenty.createmekanic.registry.CMBlocks;
@@ -61,6 +62,10 @@ public class CreateMekanicJEI implements IModPlugin {
         categories.add(category("compressing", 177, 70, CMBlocks.MECHANICAL_COMPRESSOR.get(),
                 CompressingCategory::new, recipesOf(MekanismRecipeType.COMPRESSING),
                 CMBlocks.MECHANICAL_COMPRESSOR.get()));
+
+        categories.add(category("combining", 177, 70, CMBlocks.MECHANICAL_COMBINER.get(),
+                CombiningCategory::new, recipesOf(MekanismRecipeType.COMBINING),
+                CMBlocks.MECHANICAL_COMBINER.get()));
 
         registration.addRecipeCategories(categories.toArray(IRecipeCategory[]::new));
     }

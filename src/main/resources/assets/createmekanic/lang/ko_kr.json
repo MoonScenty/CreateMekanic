@@ -7,5 +7,8 @@
 
   "block.createmekanic.mechanical_compressor": "기계식 압축기",
   "block.createmekanic.mechanical_compressor_cradle": "기계식 압축기",
-  "createmekanic.recipe.compressing": "기계식 압축"
+  "createmekanic.recipe.compressing": "기계식 압축",
+
+  "block.createmekanic.mechanical_combiner": "기계식 결합기",
+  "createmekanic.recipe.combining": "기계식 결합"
 }

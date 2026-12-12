@@ -14,6 +14,11 @@ public class CMPartialModels {
     public static final PartialModel MECHANICAL_COMPRESSOR_SHAFT = block("mechanical_compressor/shaft");
     public static final PartialModel MECHANICAL_COMPRESSOR_HEAD = block("mechanical_compressor/head");
 
+    /** Mechanical Combiner의 헤드·막대·톱니바퀴. Mixer 것을 복사해 따로 손볼 수 있게 했다. */
+    public static final PartialModel MECHANICAL_COMBINER_HEAD = block("mechanical_combiner/head");
+    public static final PartialModel MECHANICAL_COMBINER_POLE = block("mechanical_combiner/pole");
+    public static final PartialModel MECHANICAL_COMBINER_COGWHEEL = block("mechanical_combiner/cogwheel");
+
     private static PartialModel block(String path) {
         return PartialModel.of(CreateMekanic.asResource("block/" + path));
     }

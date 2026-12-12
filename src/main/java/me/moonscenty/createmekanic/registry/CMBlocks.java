@@ -10,6 +10,7 @@ import com.tterrag.registrate.util.entry.BlockEntry;
 
 import me.moonscenty.createmekanic.CreateMekanic;
 import me.moonscenty.createmekanic.config.CMStress;
+import me.moonscenty.createmekanic.content.combiner.MechanicalCombinerBlock;
 import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorBlock;
 import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorCradleBlock;
 import me.moonscenty.createmekanic.content.enricher.MechanicalEnricherBlock;
@@ -63,6 +64,18 @@ public class CMBlocks {
                     .noLootTable()
                     .sound(SoundType.NETHERITE_BLOCK))
             .register();
+
+    /** Mekanism: Combiner. Basin 위의 Vat으로, 보조 입력을 직접 든다. */
+    public static final BlockEntry<MechanicalCombinerBlock> MECHANICAL_COMBINER = register(REGISTRATE
+            .block("mechanical_combiner", MechanicalCombinerBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.COLOR_GRAY)
+                    .noOcclusion()
+                    .sound(SoundType.NETHERITE_BLOCK))
+            .transform(CMStress.setImpact(8.0))
+            .item(AssemblyOperatorBlockItem::new)
+            .build()
+            .register());
 
     private static <T extends Block> BlockEntry<T> register(BlockEntry<T> entry) {
         ALL.add(entry);

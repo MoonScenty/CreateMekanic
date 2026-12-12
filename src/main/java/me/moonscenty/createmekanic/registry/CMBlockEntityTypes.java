@@ -4,6 +4,8 @@ import com.simibubi.create.foundation.data.CreateRegistrate;
 import com.tterrag.registrate.util.entry.BlockEntityEntry;
 
 import me.moonscenty.createmekanic.CreateMekanic;
+import me.moonscenty.createmekanic.content.combiner.MechanicalCombinerBlockEntity;
+import me.moonscenty.createmekanic.content.combiner.MechanicalCombinerRenderer;
 import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorBlockEntity;
 import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorCradleBlockEntity;
 import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorRenderer;
@@ -35,7 +37,14 @@ public class CMBlockEntityTypes {
             .validBlocks(CMBlocks.MECHANICAL_COMPRESSOR_CRADLE)
             .register();
 
+    public static final BlockEntityEntry<MechanicalCombinerBlockEntity> MECHANICAL_COMBINER = REGISTRATE
+            .blockEntity("mechanical_combiner", MechanicalCombinerBlockEntity::new)
+            .validBlocks(CMBlocks.MECHANICAL_COMBINER)
+            .renderer(() -> MechanicalCombinerRenderer::new)
+            .register();
+
     public static void registerCapabilities(RegisterCapabilitiesEvent event) {
+        MechanicalCombinerBlockEntity.registerCapabilities(event, MECHANICAL_COMBINER.get());
         MechanicalCompressorBlockEntity.registerCapabilities(event, MECHANICAL_COMPRESSOR.get());
         MechanicalCompressorCradleBlockEntity.registerCapabilities(event, MECHANICAL_COMPRESSOR_CRADLE.get());
     }
