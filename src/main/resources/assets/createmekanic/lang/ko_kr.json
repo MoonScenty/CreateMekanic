@@ -25,5 +25,8 @@
   "createmekanic.recipe.reacting": "기계식 가압 반응",
 
   "block.createmekanic.mechanical_crystallizer": "기계식 결정화기",
-  "createmekanic.recipe.crystallizing": "기계식 결정화"
+  "createmekanic.recipe.crystallizing": "기계식 결정화",
+
+  "block.createmekanic.mechanical_dissolution_chamber": "기계식 용해실",
+  "createmekanic.recipe.dissolving": "기계식 화학 용해"
 }

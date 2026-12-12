@@ -6,6 +6,8 @@ import com.tterrag.registrate.util.entry.BlockEntityEntry;
 import me.moonscenty.createmekanic.CreateMekanic;
 import me.moonscenty.createmekanic.content.crystallizer.MechanicalCrystallizerBlockEntity;
 import me.moonscenty.createmekanic.content.crystallizer.MechanicalCrystallizerRenderer;
+import me.moonscenty.createmekanic.content.dissolution.MechanicalDissolutionChamberBlockEntity;
+import me.moonscenty.createmekanic.content.dissolution.MechanicalDissolutionChamberRenderer;
 import me.moonscenty.createmekanic.content.combiner.MechanicalCombinerBlockEntity;
 import me.moonscenty.createmekanic.content.combiner.MechanicalCombinerRenderer;
 import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorBlockEntity;
@@ -83,7 +85,14 @@ public class CMBlockEntityTypes {
             .renderer(() -> MechanicalCrystallizerRenderer::new)
             .register();
 
+    public static final BlockEntityEntry<MechanicalDissolutionChamberBlockEntity> MECHANICAL_DISSOLUTION_CHAMBER = REGISTRATE
+            .blockEntity("mechanical_dissolution_chamber", MechanicalDissolutionChamberBlockEntity::new)
+            .validBlocks(CMBlocks.MECHANICAL_DISSOLUTION_CHAMBER)
+            .renderer(() -> MechanicalDissolutionChamberRenderer::new)
+            .register();
+
     public static void registerCapabilities(RegisterCapabilitiesEvent event) {
+        MechanicalDissolutionChamberBlockEntity.registerCapabilities(event, MECHANICAL_DISSOLUTION_CHAMBER.get());
         MechanicalCrystallizerBlockEntity.registerCapabilities(event, MECHANICAL_CRYSTALLIZER.get());
         MechanicalReactionChamberBlockEntity.registerCapabilities(event, MECHANICAL_REACTION_CHAMBER.get());
         MechanicalInjectionChamberBlockEntity.registerCapabilities(event, MECHANICAL_INJECTION_CHAMBER.get());

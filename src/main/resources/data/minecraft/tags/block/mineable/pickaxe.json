@@ -9,6 +9,7 @@
     "createmekanic:purification_vibrator",
     "createmekanic:mechanical_injection_chamber",
     "createmekanic:mechanical_reaction_chamber",
-    "createmekanic:mechanical_crystallizer"
+    "createmekanic:mechanical_crystallizer",
+    "createmekanic:mechanical_dissolution_chamber"
   ]
 }

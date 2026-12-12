@@ -13,6 +13,7 @@ import com.simibubi.create.compat.jei.category.CreateRecipeCategory.Info;
 import me.moonscenty.createmekanic.CreateMekanic;
 import me.moonscenty.createmekanic.compat.jei.category.CombiningCategory;
 import me.moonscenty.createmekanic.compat.jei.category.CompressingCategory;
+import me.moonscenty.createmekanic.compat.jei.category.DissolvingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.EnrichingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.InfusingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.CrystallizingCategory;
@@ -92,6 +93,10 @@ public class CreateMekanicJEI implements IModPlugin {
         categories.add(category("crystallizing", 177, 70, CMBlocks.MECHANICAL_CRYSTALLIZER.get(),
                 CrystallizingCategory::new, recipesOf(MekanismRecipeType.CRYSTALLIZING),
                 CMBlocks.MECHANICAL_CRYSTALLIZER.get(), AllBlocks.BASIN.get()));
+
+        categories.add(category("dissolving", 177, 103, CMBlocks.MECHANICAL_DISSOLUTION_CHAMBER.get(),
+                DissolvingCategory::new, recipesOf(MekanismRecipeType.DISSOLUTION),
+                CMBlocks.MECHANICAL_DISSOLUTION_CHAMBER.get(), AllBlocks.BASIN.get()));
 
         registration.addRecipeCategories(categories.toArray(IRecipeCategory[]::new));
     }

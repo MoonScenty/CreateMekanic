@@ -11,6 +11,7 @@ import com.tterrag.registrate.util.entry.BlockEntry;
 import me.moonscenty.createmekanic.CreateMekanic;
 import me.moonscenty.createmekanic.config.CMStress;
 import me.moonscenty.createmekanic.content.crystallizer.MechanicalCrystallizerBlock;
+import me.moonscenty.createmekanic.content.dissolution.MechanicalDissolutionChamberBlock;
 import me.moonscenty.createmekanic.content.combiner.MechanicalCombinerBlock;
 import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorBlock;
 import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorCradleBlock;
@@ -147,6 +148,21 @@ public class CMBlocks {
                     .sound(SoundType.NETHERITE_BLOCK))
             .transform(CMStress.setImpact(8.0))
             .item(AssemblyOperatorBlockItem::new)
+            .build()
+            .register());
+
+    /**
+     * Mekanism: Chemical Dissolution Chamber. Purification Vibrator처럼 Basin을 품지만, 떨지 않고 천천히
+     * 기울어진다 - {@link me.moonscenty.createmekanic.content.dissolution.MechanicalDissolutionChamberBlockEntity} 참고.
+     */
+    public static final BlockEntry<MechanicalDissolutionChamberBlock> MECHANICAL_DISSOLUTION_CHAMBER = register(REGISTRATE
+            .block("mechanical_dissolution_chamber", MechanicalDissolutionChamberBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.COLOR_GRAY)
+                    .noOcclusion()
+                    .sound(SoundType.NETHERITE_BLOCK))
+            .transform(CMStress.setImpact(16.0))
+            .item()
             .build()
             .register());
 

@@ -25,5 +25,8 @@
   "createmekanic.recipe.reacting": "Mechanical Reacting",
 
   "block.createmekanic.mechanical_crystallizer": "Mechanical Crystallizer",
-  "createmekanic.recipe.crystallizing": "Mechanical Crystallizing"
+  "createmekanic.recipe.crystallizing": "Mechanical Crystallizing",
+
+  "block.createmekanic.mechanical_dissolution_chamber": "Mechanical Dissolution Chamber",
+  "createmekanic.recipe.dissolving": "Mechanical Dissolving"
 }

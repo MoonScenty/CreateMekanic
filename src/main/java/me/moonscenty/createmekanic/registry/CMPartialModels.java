@@ -47,6 +47,9 @@ public class CMPartialModels {
     public static final PartialModel MECHANICAL_CRYSTALLIZER_HEAD = block("mechanical_crystallizer/head");
     public static final PartialModel MECHANICAL_CRYSTALLIZER_ARROWS = block("mechanical_crystallizer/arrows");
 
+    /** Mechanical Dissolution Chamber의 기울어지는 테이블. 피스톤 위 전부다. */
+    public static final PartialModel MECHANICAL_DISSOLUTION_CHAMBER_HEAD = block("mechanical_dissolution_chamber/head");
+
     private static PartialModel block(String path) {
         return PartialModel.of(CreateMekanic.asResource("block/" + path));
     }
