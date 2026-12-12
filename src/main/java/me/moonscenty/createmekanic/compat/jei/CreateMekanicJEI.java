@@ -22,6 +22,7 @@ import me.moonscenty.createmekanic.compat.jei.category.InjectingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.ReactingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.OxidizingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.PurifyingCategory;
+import me.moonscenty.createmekanic.compat.jei.category.WashingCategory;
 import me.moonscenty.createmekanic.registry.CMBlocks;
 
 import mekanism.api.recipes.MekanismRecipe;
@@ -108,6 +109,11 @@ public class CreateMekanicJEI implements IModPlugin {
         categories.add(category("oxidizing", 177, 70, CMBlocks.MECHANICAL_OXIDIZER.get(),
                 OxidizingCategory::new, recipesOf(MekanismRecipeType.OXIDIZING),
                 CMBlocks.MECHANICAL_OXIDIZER.get(), AllBlocks.BASIN.get()));
+
+        // Basin은 촉매에 넣지 않는다: 이 기계는 물을 자기 용기에 담는다.
+        categories.add(category("washing", 177, 85, CMBlocks.MECHANICAL_WASHER.get(),
+                WashingCategory::new, recipesOf(MekanismRecipeType.WASHING),
+                CMBlocks.MECHANICAL_WASHER.get()));
 
         registration.addRecipeCategories(categories.toArray(IRecipeCategory[]::new));
     }

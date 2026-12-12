@@ -35,5 +35,8 @@
   "createmekanic.recipe.chemical_infusing": "기계식 화학 혼합",
 
   "block.createmekanic.mechanical_oxidizer": "기계식 산화기",
-  "createmekanic.recipe.oxidizing": "기계식 화학 산화"
+  "createmekanic.recipe.oxidizing": "기계식 화학 산화",
+
+  "block.createmekanic.mechanical_washer": "기계식 세척기",
+  "createmekanic.recipe.washing": "기계식 화학 세척"
 }

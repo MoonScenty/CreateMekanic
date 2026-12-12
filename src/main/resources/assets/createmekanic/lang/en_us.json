@@ -35,5 +35,8 @@
   "createmekanic.recipe.chemical_infusing": "Mechanical Chemical Infusing",
 
   "block.createmekanic.mechanical_oxidizer": "Mechanical Oxidizer",
-  "createmekanic.recipe.oxidizing": "Mechanical Oxidizing"
+  "createmekanic.recipe.oxidizing": "Mechanical Oxidizing",
+
+  "block.createmekanic.mechanical_washer": "Mechanical Washer",
+  "createmekanic.recipe.washing": "Mechanical Washing"
 }

@@ -60,6 +60,9 @@ public class CMPartialModels {
     public static final PartialModel MECHANICAL_OXIDIZER_HEAD = block("mechanical_oxidizer/head");
     public static final PartialModel MECHANICAL_OXIDIZER_ARROWS = block("mechanical_oxidizer/arrows");
 
+    /** Mechanical Washer의 스크루: 가운데 축에 날개 여섯 장, Y축으로 돈다. */
+    public static final PartialModel MECHANICAL_WASHER_PROPELLER = block("mechanical_washer/propeller");
+
     private static PartialModel block(String path) {
         return PartialModel.of(CreateMekanic.asResource("block/" + path));
     }

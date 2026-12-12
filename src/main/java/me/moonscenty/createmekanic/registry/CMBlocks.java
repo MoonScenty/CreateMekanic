@@ -23,6 +23,7 @@ import me.moonscenty.createmekanic.content.injection.MechanicalInjectionChamberB
 import me.moonscenty.createmekanic.content.oxidizer.MechanicalOxidizerBlock;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberBlock;
 import me.moonscenty.createmekanic.content.vibrator.PurificationVibratorBlock;
+import me.moonscenty.createmekanic.content.washer.MechanicalWasherBlock;
 
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
@@ -208,6 +209,21 @@ public class CMBlocks {
                     .sound(SoundType.NETHERITE_BLOCK))
             .transform(CMStress.setImpact(8.0))
             .item(AssemblyOperatorBlockItem::new)
+            .build()
+            .register());
+
+    /**
+     * Mekanism: Chemical Washer. Vat이 아니라 가운데에 스크루가 도는 밀폐 용기로, 물을 직접 담고 축을 아래에서
+     * 받는다 - Basin을 둘 자리가 없다.
+     */
+    public static final BlockEntry<MechanicalWasherBlock> MECHANICAL_WASHER = register(REGISTRATE
+            .block("mechanical_washer", MechanicalWasherBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.COLOR_GRAY)
+                    .noOcclusion()
+                    .sound(SoundType.NETHERITE_BLOCK))
+            .transform(CMStress.setImpact(8.0))
+            .item()
             .build()
             .register());
 
