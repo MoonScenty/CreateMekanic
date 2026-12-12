@@ -28,5 +28,9 @@
   "createmekanic.recipe.crystallizing": "Mechanical Crystallizing",
 
   "block.createmekanic.mechanical_dissolution_chamber": "Mechanical Dissolution Chamber",
-  "createmekanic.recipe.dissolving": "Mechanical Dissolving"
+  "createmekanic.recipe.dissolving": "Mechanical Dissolving",
+
+  "block.createmekanic.mechanical_chemistry_infuser": "Mechanical Chemistry Infuser",
+  "block.createmekanic.mechanical_chemistry_infuser_side": "Mechanical Chemistry Infuser",
+  "createmekanic.recipe.chemical_infusing": "Mechanical Chemical Infusing"
 }

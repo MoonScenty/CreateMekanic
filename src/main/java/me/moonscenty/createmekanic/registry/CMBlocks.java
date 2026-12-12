@@ -10,6 +10,8 @@ import com.tterrag.registrate.util.entry.BlockEntry;
 
 import me.moonscenty.createmekanic.CreateMekanic;
 import me.moonscenty.createmekanic.config.CMStress;
+import me.moonscenty.createmekanic.content.chemistry.MechanicalChemistryInfuserBlock;
+import me.moonscenty.createmekanic.content.chemistry.MechanicalChemistryInfuserSideBlock;
 import me.moonscenty.createmekanic.content.crystallizer.MechanicalCrystallizerBlock;
 import me.moonscenty.createmekanic.content.dissolution.MechanicalDissolutionChamberBlock;
 import me.moonscenty.createmekanic.content.combiner.MechanicalCombinerBlock;
@@ -24,6 +26,7 @@ import me.moonscenty.createmekanic.content.vibrator.PurificationVibratorBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.material.PushReaction;
 
 /**
  * 모든 기계 블록. Stress Impact는 Create 단위(SU/RPM)로, Mekanism의 틱당 에너지 소모를 대신한다.
@@ -165,6 +168,35 @@ public class CMBlocks {
             .item()
             .build()
             .register());
+
+    /**
+     * Mekanism: Chemical Infuser. 양옆 탱크로 기체 둘을 받아 가운데에서 하나를 내는 세 칸짜리 기계 -
+     * {@link me.moonscenty.createmekanic.content.chemistry.MechanicalChemistryInfuserBlock} 참고.
+     */
+    public static final BlockEntry<MechanicalChemistryInfuserBlock> MECHANICAL_CHEMISTRY_INFUSER = register(REGISTRATE
+            .block("mechanical_chemistry_infuser", MechanicalChemistryInfuserBlock::new)
+            .initialProperties(SharedProperties::copperMetal)
+            .properties(p -> p.mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .noOcclusion()
+                    // 세 칸 너비라 피스톤이 한 칸만 밀면 찢어진다.
+                    .pushReaction(PushReaction.BLOCK)
+                    .sound(SoundType.COPPER))
+            .transform(CMStress.setImpact(8.0))
+            // 평범한 아이템: Basin을 쓰지 않으므로 Basin이 없다고 경고하는 AssemblyOperatorBlockItem이 필요 없다.
+            .item()
+            .build()
+            .register());
+
+    /** 위 기계의 바깥 두 칸. 기계가 놓고, 손으로 놓을 수 없고, 아무것도 떨구지 않는다. */
+    public static final BlockEntry<MechanicalChemistryInfuserSideBlock> MECHANICAL_CHEMISTRY_INFUSER_SIDE = REGISTRATE
+            .block("mechanical_chemistry_infuser_side", MechanicalChemistryInfuserSideBlock::new)
+            .initialProperties(SharedProperties::copperMetal)
+            .properties(p -> p.mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .noOcclusion()
+                    .noLootTable()
+                    .pushReaction(PushReaction.BLOCK)
+                    .sound(SoundType.COPPER))
+            .register();
 
     private static <T extends Block> BlockEntry<T> register(BlockEntry<T> entry) {
         ALL.add(entry);

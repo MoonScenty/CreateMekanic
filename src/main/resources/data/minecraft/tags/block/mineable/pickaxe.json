@@ -10,6 +10,8 @@
     "createmekanic:mechanical_injection_chamber",
     "createmekanic:mechanical_reaction_chamber",
     "createmekanic:mechanical_crystallizer",
-    "createmekanic:mechanical_dissolution_chamber"
+    "createmekanic:mechanical_dissolution_chamber",
+    "createmekanic:mechanical_chemistry_infuser",
+    "createmekanic:mechanical_chemistry_infuser_side"
   ]
 }

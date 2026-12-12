@@ -50,6 +50,11 @@ public class CMPartialModels {
     /** Mechanical Dissolution Chamber의 기울어지는 테이블. 피스톤 위 전부다. */
     public static final PartialModel MECHANICAL_DISSOLUTION_CHAMBER_HEAD = block("mechanical_dissolution_chamber/head");
 
+    /** Mechanical Chemistry Infuser 뚜껑 위의 축과, 옆 탱크로 밀려 나가는 두 파이프. */
+    public static final PartialModel MECHANICAL_CHEMISTRY_INFUSER_AXIS = block("mechanical_chemistry_infuser/axis");
+    public static final PartialModel MECHANICAL_CHEMISTRY_INFUSER_LEFT_PIPE = block("mechanical_chemistry_infuser/left_pipe");
+    public static final PartialModel MECHANICAL_CHEMISTRY_INFUSER_RIGHT_PIPE = block("mechanical_chemistry_infuser/right_pipe");
+
     private static PartialModel block(String path) {
         return PartialModel.of(CreateMekanic.asResource("block/" + path));
     }

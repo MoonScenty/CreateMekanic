@@ -28,5 +28,9 @@
   "createmekanic.recipe.crystallizing": "기계식 결정화",
 
   "block.createmekanic.mechanical_dissolution_chamber": "기계식 용해실",
-  "createmekanic.recipe.dissolving": "기계식 화학 용해"
+  "createmekanic.recipe.dissolving": "기계식 화학 용해",
+
+  "block.createmekanic.mechanical_chemistry_infuser": "기계식 화학 주입기",
+  "block.createmekanic.mechanical_chemistry_infuser_side": "기계식 화학 주입기",
+  "createmekanic.recipe.chemical_infusing": "기계식 화학 혼합"
 }

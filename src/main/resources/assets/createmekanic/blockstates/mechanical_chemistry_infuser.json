@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "createmekanic:block/mechanical_chemistry_infuser/block" },
+    "facing=east":  { "model": "createmekanic:block/mechanical_chemistry_infuser/block", "y": 90 },
+    "facing=south": { "model": "createmekanic:block/mechanical_chemistry_infuser/block", "y": 180 },
+    "facing=west":  { "model": "createmekanic:block/mechanical_chemistry_infuser/block", "y": 270 }
+  }
+}

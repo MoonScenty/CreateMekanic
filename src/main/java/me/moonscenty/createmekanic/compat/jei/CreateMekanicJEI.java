@@ -11,6 +11,7 @@ import com.simibubi.create.compat.jei.category.CreateRecipeCategory;
 import com.simibubi.create.compat.jei.category.CreateRecipeCategory.Info;
 
 import me.moonscenty.createmekanic.CreateMekanic;
+import me.moonscenty.createmekanic.compat.jei.category.ChemicalInfusingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.CombiningCategory;
 import me.moonscenty.createmekanic.compat.jei.category.CompressingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.DissolvingCategory;
@@ -97,6 +98,11 @@ public class CreateMekanicJEI implements IModPlugin {
         categories.add(category("dissolving", 177, 103, CMBlocks.MECHANICAL_DISSOLUTION_CHAMBER.get(),
                 DissolvingCategory::new, recipesOf(MekanismRecipeType.DISSOLUTION),
                 CMBlocks.MECHANICAL_DISSOLUTION_CHAMBER.get(), AllBlocks.BASIN.get()));
+
+        // Basin은 촉매에 넣지 않는다: 이 기계는 Basin을 쓰지 않는다.
+        categories.add(category("chemical_infusing", 177, 70, CMBlocks.MECHANICAL_CHEMISTRY_INFUSER.get(),
+                ChemicalInfusingCategory::new, recipesOf(MekanismRecipeType.CHEMICAL_INFUSING),
+                CMBlocks.MECHANICAL_CHEMISTRY_INFUSER.get()));
 
         registration.addRecipeCategories(categories.toArray(IRecipeCategory[]::new));
     }
