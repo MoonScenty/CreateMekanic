@@ -10,6 +10,7 @@ import com.tterrag.registrate.util.entry.BlockEntry;
 
 import me.moonscenty.createmekanic.CreateMekanic;
 import me.moonscenty.createmekanic.config.CMStress;
+import me.moonscenty.createmekanic.content.crystallizer.MechanicalCrystallizerBlock;
 import me.moonscenty.createmekanic.content.combiner.MechanicalCombinerBlock;
 import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorBlock;
 import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorCradleBlock;
@@ -134,6 +135,18 @@ public class CMBlocks {
                     .sound(SoundType.NETHERITE_BLOCK))
             .transform(CMStress.setImpact(8.0))
             .item()
+            .build()
+            .register());
+
+    /** Mekanism: Chemical Crystallizer. Mechanical Injection Chamber와 같은 하우징에 화학 탱크 하나를 갖는다. */
+    public static final BlockEntry<MechanicalCrystallizerBlock> MECHANICAL_CRYSTALLIZER = register(REGISTRATE
+            .block("mechanical_crystallizer", MechanicalCrystallizerBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.COLOR_GRAY)
+                    .noOcclusion()
+                    .sound(SoundType.NETHERITE_BLOCK))
+            .transform(CMStress.setImpact(8.0))
+            .item(AssemblyOperatorBlockItem::new)
             .build()
             .register());
 

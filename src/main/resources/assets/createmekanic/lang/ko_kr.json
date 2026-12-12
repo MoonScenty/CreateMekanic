@@ -22,5 +22,8 @@
   "createmekanic.recipe.injecting": "기계식 화학 주입",
 
   "block.createmekanic.mechanical_reaction_chamber": "기계식 반응실",
-  "createmekanic.recipe.reacting": "기계식 가압 반응"
+  "createmekanic.recipe.reacting": "기계식 가압 반응",
+
+  "block.createmekanic.mechanical_crystallizer": "기계식 결정화기",
+  "createmekanic.recipe.crystallizing": "기계식 결정화"
 }

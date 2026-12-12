@@ -42,6 +42,11 @@ public class CMPartialModels {
     /** Mechanical Reaction Chamber를 가로지르는 축. X축 기준으로 그려져 있다. */
     public static final PartialModel MECHANICAL_REACTION_CHAMBER_SHAFT = block("mechanical_reaction_chamber/shaft");
 
+    /** Mechanical Crystallizer의 톱니바퀴, 내려찍는 헤드, 몸체의 화살표. Injection Chamber 것을 따로 복사했다. */
+    public static final PartialModel MECHANICAL_CRYSTALLIZER_COG = block("mechanical_crystallizer/cog");
+    public static final PartialModel MECHANICAL_CRYSTALLIZER_HEAD = block("mechanical_crystallizer/head");
+    public static final PartialModel MECHANICAL_CRYSTALLIZER_ARROWS = block("mechanical_crystallizer/arrows");
+
     private static PartialModel block(String path) {
         return PartialModel.of(CreateMekanic.asResource("block/" + path));
     }

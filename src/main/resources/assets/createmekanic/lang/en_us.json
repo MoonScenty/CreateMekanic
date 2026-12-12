@@ -22,5 +22,8 @@
   "createmekanic.recipe.injecting": "Mechanical Injecting",
 
   "block.createmekanic.mechanical_reaction_chamber": "Mechanical Reaction Chamber",
-  "createmekanic.recipe.reacting": "Mechanical Reacting"
+  "createmekanic.recipe.reacting": "Mechanical Reacting",
+
+  "block.createmekanic.mechanical_crystallizer": "Mechanical Crystallizer",
+  "createmekanic.recipe.crystallizing": "Mechanical Crystallizing"
 }

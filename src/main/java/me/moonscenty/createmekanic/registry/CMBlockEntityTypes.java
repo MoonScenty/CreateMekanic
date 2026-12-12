@@ -4,6 +4,8 @@ import com.simibubi.create.foundation.data.CreateRegistrate;
 import com.tterrag.registrate.util.entry.BlockEntityEntry;
 
 import me.moonscenty.createmekanic.CreateMekanic;
+import me.moonscenty.createmekanic.content.crystallizer.MechanicalCrystallizerBlockEntity;
+import me.moonscenty.createmekanic.content.crystallizer.MechanicalCrystallizerRenderer;
 import me.moonscenty.createmekanic.content.combiner.MechanicalCombinerBlockEntity;
 import me.moonscenty.createmekanic.content.combiner.MechanicalCombinerRenderer;
 import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorBlockEntity;
@@ -75,7 +77,14 @@ public class CMBlockEntityTypes {
             .renderer(() -> MechanicalReactionChamberRenderer::new)
             .register();
 
+    public static final BlockEntityEntry<MechanicalCrystallizerBlockEntity> MECHANICAL_CRYSTALLIZER = REGISTRATE
+            .blockEntity("mechanical_crystallizer", MechanicalCrystallizerBlockEntity::new)
+            .validBlocks(CMBlocks.MECHANICAL_CRYSTALLIZER)
+            .renderer(() -> MechanicalCrystallizerRenderer::new)
+            .register();
+
     public static void registerCapabilities(RegisterCapabilitiesEvent event) {
+        MechanicalCrystallizerBlockEntity.registerCapabilities(event, MECHANICAL_CRYSTALLIZER.get());
         MechanicalReactionChamberBlockEntity.registerCapabilities(event, MECHANICAL_REACTION_CHAMBER.get());
         MechanicalInjectionChamberBlockEntity.registerCapabilities(event, MECHANICAL_INJECTION_CHAMBER.get());
         PurificationVibratorBlockEntity.registerCapabilities(event, PURIFICATION_VIBRATOR.get());
