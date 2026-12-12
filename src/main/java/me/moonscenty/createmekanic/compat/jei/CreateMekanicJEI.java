@@ -1,5 +1,7 @@
 package me.moonscenty.createmekanic.compat.jei;
 
+import net.minecraft.world.level.block.Blocks;
+import mekanism.api.recipes.RotaryRecipe;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Supplier;
@@ -22,6 +24,7 @@ import me.moonscenty.createmekanic.compat.jei.category.InjectingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.ReactingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.OxidizingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.PurifyingCategory;
+import me.moonscenty.createmekanic.compat.jei.category.RotaryCategory;
 import me.moonscenty.createmekanic.compat.jei.category.WashingCategory;
 import me.moonscenty.createmekanic.registry.CMBlocks;
 
@@ -115,6 +118,15 @@ public class CreateMekanicJEI implements IModPlugin {
                 WashingCategory::new, recipesOf(MekanismRecipeType.WASHING),
                 CMBlocks.MECHANICAL_WASHER.get()));
 
+        // Mekanism rotary 레시피를 Mechanical Condensentrator가 돌리는 방향별로 나눈다. 방향은 Basin 아래
+        // 블록이 정하므로, 각 쪽에 그 블록을 촉매로 단다.
+        categories.add(category("condensentrating", 177, 103, CMBlocks.MECHANICAL_CONDENSENTRATOR.get(),
+                RotaryCategory::condensentrating, rotaryRecipes(true),
+                CMBlocks.MECHANICAL_CONDENSENTRATOR.get(), AllBlocks.BASIN.get(), Blocks.PACKED_ICE));
+        categories.add(category("decondensentrating", 177, 103, CMBlocks.MECHANICAL_CONDENSENTRATOR.get(),
+                RotaryCategory::decondensentrating, rotaryRecipes(false),
+                CMBlocks.MECHANICAL_CONDENSENTRATOR.get(), AllBlocks.BASIN.get(), AllBlocks.BLAZE_BURNER.get()));
+
         registration.addRecipeCategories(categories.toArray(IRecipeCategory[]::new));
     }
 
@@ -144,6 +156,14 @@ public class CreateMekanicJEI implements IModPlugin {
     }
 
     /** Mekanism 레시피 타입의 레시피 목록. JEI는 월드 접속 뒤에 묻지만, 월드가 없으면 빈 목록을 준다. */
+    /** 한쪽 방향으로 가는 Mekanism rotary 레시피: {@code condensentrating}이면 기체 → 액체, 아니면 액체 → 기체. */
+    private static Supplier<List<RecipeHolder<RotaryRecipe>>> rotaryRecipes(boolean condensentrating) {
+        return () -> recipesOf(MekanismRecipeType.ROTARY).get().stream()
+                .filter(holder -> condensentrating ? holder.value().hasChemicalToFluid()
+                        : holder.value().hasFluidToChemical())
+                .toList();
+    }
+
     private static <I extends RecipeInput, T extends MekanismRecipe<I>> Supplier<List<RecipeHolder<T>>> recipesOf(
             IMekanismRecipeTypeProvider<I, T, ?> recipeType) {
         return () -> {

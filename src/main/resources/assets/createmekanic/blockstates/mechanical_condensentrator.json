@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "createmekanic:block/mechanical_condensentrator/block"
+    },
+    "axis=x": {
+      "model": "createmekanic:block/mechanical_condensentrator/block",
+      "y": 90
+    }
+  }
+}

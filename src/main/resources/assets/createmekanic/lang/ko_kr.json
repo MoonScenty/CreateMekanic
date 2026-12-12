@@ -38,5 +38,9 @@
   "createmekanic.recipe.oxidizing": "기계식 화학 산화",
 
   "block.createmekanic.mechanical_washer": "기계식 세척기",
-  "createmekanic.recipe.washing": "기계식 화학 세척"
+  "createmekanic.recipe.washing": "기계식 화학 세척",
+
+  "block.createmekanic.mechanical_condensentrator": "기계식 응축기",
+  "createmekanic.recipe.condensentrating": "기계식 응축",
+  "createmekanic.recipe.decondensentrating": "기계식 기화"
 }

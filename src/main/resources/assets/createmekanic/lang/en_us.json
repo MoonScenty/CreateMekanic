@@ -38,5 +38,9 @@
   "createmekanic.recipe.oxidizing": "Mechanical Oxidizing",
 
   "block.createmekanic.mechanical_washer": "Mechanical Washer",
-  "createmekanic.recipe.washing": "Mechanical Washing"
+  "createmekanic.recipe.washing": "Mechanical Washing",
+
+  "block.createmekanic.mechanical_condensentrator": "Mechanical Condensentrator",
+  "createmekanic.recipe.condensentrating": "Mechanical Condensentrating",
+  "createmekanic.recipe.decondensentrating": "Mechanical Decondensentrating"
 }

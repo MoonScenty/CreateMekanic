@@ -14,6 +14,7 @@ import me.moonscenty.createmekanic.content.chemistry.MechanicalChemistryInfuserB
 import me.moonscenty.createmekanic.content.chemistry.MechanicalChemistryInfuserSideBlock;
 import me.moonscenty.createmekanic.content.crystallizer.MechanicalCrystallizerBlock;
 import me.moonscenty.createmekanic.content.dissolution.MechanicalDissolutionChamberBlock;
+import me.moonscenty.createmekanic.content.condensentrator.MechanicalCondensentratorBlock;
 import me.moonscenty.createmekanic.content.combiner.MechanicalCombinerBlock;
 import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorBlock;
 import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorCradleBlock;
@@ -223,6 +224,21 @@ public class CMBlocks {
                     .noOcclusion()
                     .sound(SoundType.NETHERITE_BLOCK))
             .transform(CMStress.setImpact(8.0))
+            .item()
+            .build()
+            .register());
+
+    /**
+     * Mekanism: Rotary Condensentrator. Dissolution Chamber를 뒤집어, Basin을 위가 아니라 아래에 단다.
+     * Packed Ice 위에서 응축하고, 가열된 Blaze Burner 위에서 기화한다.
+     */
+    public static final BlockEntry<MechanicalCondensentratorBlock> MECHANICAL_CONDENSENTRATOR = register(REGISTRATE
+            .block("mechanical_condensentrator", MechanicalCondensentratorBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.COLOR_GRAY)
+                    .noOcclusion()
+                    .sound(SoundType.NETHERITE_BLOCK))
+            .transform(CMStress.setImpact(16.0))
             .item()
             .build()
             .register());

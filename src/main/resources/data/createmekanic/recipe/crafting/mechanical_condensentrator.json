@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    "CWC",
+    "BBB"
+  ],
+  "key": {
+    "X": {
+      "item": "create:fluid_tank"
+    },
+    "C": {
+      "item": "create:cogwheel"
+    },
+    "W": {
+      "item": "create:mechanical_pump"
+    },
+    "B": {
+      "item": "create:copper_casing"
+    }
+  },
+  "result": {
+    "id": "createmekanic:mechanical_condensentrator",
+    "count": 1
+  }
+}
