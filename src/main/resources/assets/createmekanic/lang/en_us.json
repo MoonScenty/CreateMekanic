@@ -51,5 +51,14 @@
   "createmekanic.recipe.nutritional_liquifying": "Nutritional Liquifying",
 
   "block.createmekanic.mechanical_isotopic_centrifuge": "Mechanical Isotopic Centrifuge",
-  "createmekanic.recipe.centrifuging": "Mechanical Centrifuging"
+  "createmekanic.recipe.centrifuging": "Mechanical Centrifuging",
+
+  "block.createmekanic.solar_neutron_collector": "Solar Neutron Collector",
+  "block.createmekanic.solar_neutron_collector_panel": "Solar Neutron Collector",
+  "createmekanic.recipe.activating": "Solar Neutron Activation",
+  "createmekanic.gui.solar_neutron_collector.input": "Input",
+  "createmekanic.gui.solar_neutron_collector.output": "Output",
+  "createmekanic.gui.solar_neutron_collector.empty": "Empty",
+  "createmekanic.gui.solar_neutron_collector.sunlit": "In sunlight",
+  "createmekanic.gui.solar_neutron_collector.no_sun": "No sunlight"
 }

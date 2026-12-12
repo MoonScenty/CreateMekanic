@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "createmekanic:block/solar_neutron_collector/panel" }
+  }
+}

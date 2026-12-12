@@ -27,6 +27,7 @@ import me.moonscenty.createmekanic.content.nutrition.NutritionalLiquidMixerBlock
 import me.moonscenty.createmekanic.content.nutrition.NutritionalLiquidMixerRenderer;
 import me.moonscenty.createmekanic.content.centrifuge.MechanicalIsotopicCentrifugeBlockEntity;
 import me.moonscenty.createmekanic.content.centrifuge.MechanicalIsotopicCentrifugeRenderer;
+import me.moonscenty.createmekanic.content.solar.SolarNeutronCollectorBlockEntity;
 import me.moonscenty.createmekanic.content.oxidizer.MechanicalOxidizerRenderer;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberBlockEntity;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberRenderer;
@@ -147,7 +148,13 @@ public class CMBlockEntityTypes {
             .renderer(() -> MechanicalIsotopicCentrifugeRenderer::new)
             .register();
 
+    public static final BlockEntityEntry<SolarNeutronCollectorBlockEntity> SOLAR_NEUTRON_COLLECTOR = REGISTRATE
+            .blockEntity("solar_neutron_collector", SolarNeutronCollectorBlockEntity::new)
+            .validBlocks(CMBlocks.SOLAR_NEUTRON_COLLECTOR)
+            .register();
+
     public static void registerCapabilities(RegisterCapabilitiesEvent event) {
+        SolarNeutronCollectorBlockEntity.registerCapabilities(event, SOLAR_NEUTRON_COLLECTOR.get());
         MechanicalIsotopicCentrifugeBlockEntity.registerCapabilities(event, MECHANICAL_ISOTOPIC_CENTRIFUGE.get());
         MechanicalElectrolyzerBlockEntity.registerCapabilities(event, MECHANICAL_ELECTROLYZER.get());
         MechanicalCondensentratorBlockEntity.registerCapabilities(event, MECHANICAL_CONDENSENTRATOR.get());

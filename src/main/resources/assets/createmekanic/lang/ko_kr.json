@@ -51,5 +51,14 @@
   "createmekanic.recipe.nutritional_liquifying": "영양 액화",
 
   "block.createmekanic.mechanical_isotopic_centrifuge": "기계식 동위원소 원심분리기",
-  "createmekanic.recipe.centrifuging": "기계식 원심분리"
+  "createmekanic.recipe.centrifuging": "기계식 원심분리",
+
+  "block.createmekanic.solar_neutron_collector": "태양 중성자 수집기",
+  "block.createmekanic.solar_neutron_collector_panel": "태양 중성자 수집기",
+  "createmekanic.recipe.activating": "태양 중성자 활성",
+  "createmekanic.gui.solar_neutron_collector.input": "입력",
+  "createmekanic.gui.solar_neutron_collector.output": "출력",
+  "createmekanic.gui.solar_neutron_collector.empty": "비어 있음",
+  "createmekanic.gui.solar_neutron_collector.sunlit": "햇빛을 받는 중",
+  "createmekanic.gui.solar_neutron_collector.no_sun": "햇빛 없음"
 }

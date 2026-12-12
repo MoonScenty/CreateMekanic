@@ -25,6 +25,8 @@ import me.moonscenty.createmekanic.content.oxidizer.MechanicalOxidizerBlock;
 import me.moonscenty.createmekanic.content.electrolyzer.MechanicalElectrolyzerBlock;
 import me.moonscenty.createmekanic.content.nutrition.NutritionalLiquidMixerBlock;
 import me.moonscenty.createmekanic.content.centrifuge.MechanicalIsotopicCentrifugeBlock;
+import me.moonscenty.createmekanic.content.solar.SolarNeutronCollectorBlock;
+import me.moonscenty.createmekanic.content.solar.SolarNeutronCollectorPanelBlock;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberBlock;
 import me.moonscenty.createmekanic.content.vibrator.PurificationVibratorBlock;
 import me.moonscenty.createmekanic.content.washer.MechanicalWasherBlock;
@@ -287,6 +289,30 @@ public class CMBlocks {
             .item()
             .build()
             .register());
+
+    /**
+     * Mekanism: Solar Neutron Activator. 축도 응력도 없다 - Mekanism 원본처럼 햇빛만으로 돈다. 이름은 원본과 겹치지
+     * 않게 바꿨다.
+     */
+    public static final BlockEntry<SolarNeutronCollectorBlock> SOLAR_NEUTRON_COLLECTOR = register(REGISTRATE
+            .block("solar_neutron_collector", SolarNeutronCollectorBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.COLOR_GRAY)
+                    .noOcclusion()
+                    .sound(SoundType.NETHERITE_BLOCK))
+            .item()
+            .build()
+            .register());
+
+    /** 위 기계의 위 칸. 기계가 놓고, 손으로 놓을 수 없고, 아무것도 떨구지 않는다. */
+    public static final BlockEntry<SolarNeutronCollectorPanelBlock> SOLAR_NEUTRON_COLLECTOR_PANEL = REGISTRATE
+            .block("solar_neutron_collector_panel", SolarNeutronCollectorPanelBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.COLOR_GRAY)
+                    .noOcclusion()
+                    .noLootTable()
+                    .sound(SoundType.NETHERITE_BLOCK))
+            .register();
 
     private static <T extends Block> BlockEntry<T> register(BlockEntry<T> entry) {
         ALL.add(entry);

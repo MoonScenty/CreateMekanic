@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " D ",
+    "TBT",
+    "CCC"
+  ],
+  "key": {
+    "D": { "item": "minecraft:daylight_detector" },
+    "T": { "item": "mekanism:basic_chemical_tank" },
+    "B": { "item": "create:basin" },
+    "C": { "item": "create:copper_casing" }
+  },
+  "result": {
+    "id": "createmekanic:solar_neutron_collector",
+    "count": 1
+  }
+}

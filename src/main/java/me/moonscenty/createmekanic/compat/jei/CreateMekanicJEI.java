@@ -26,6 +26,7 @@ import me.moonscenty.createmekanic.compat.jei.category.OxidizingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.SeparatingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.NutritionalLiquifyingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.CentrifugingCategory;
+import me.moonscenty.createmekanic.compat.jei.category.ActivatingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.PurifyingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.RotaryCategory;
 import me.moonscenty.createmekanic.compat.jei.category.WashingCategory;
@@ -142,6 +143,11 @@ public class CreateMekanicJEI implements IModPlugin {
         categories.add(category("centrifuging", 177, 103, CMBlocks.MECHANICAL_ISOTOPIC_CENTRIFUGE.get(),
                 CentrifugingCategory::new, recipesOf(MekanismRecipeType.CENTRIFUGING),
                 CMBlocks.MECHANICAL_ISOTOPIC_CENTRIFUGE.get(), AllBlocks.BASIN.get()));
+
+        // Basin은 촉매에 넣지 않는다: 이 기계의 Basin은 모델의 일부일 뿐이다.
+        categories.add(category("activating", 177, 85, CMBlocks.SOLAR_NEUTRON_COLLECTOR.get(),
+                ActivatingCategory::new, recipesOf(MekanismRecipeType.ACTIVATING),
+                CMBlocks.SOLAR_NEUTRON_COLLECTOR.get()));
 
         registration.addRecipeCategories(categories.toArray(IRecipeCategory[]::new));
     }
