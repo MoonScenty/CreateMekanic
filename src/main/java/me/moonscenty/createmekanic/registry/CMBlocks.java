@@ -15,6 +15,7 @@ import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorBlock;
 import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorCradleBlock;
 import me.moonscenty.createmekanic.content.enricher.MechanicalEnricherBlock;
 import me.moonscenty.createmekanic.content.infuser.MechanicalMetallurgicInfuserBlock;
+import me.moonscenty.createmekanic.content.injection.MechanicalInjectionChamberBlock;
 import me.moonscenty.createmekanic.content.vibrator.PurificationVibratorBlock;
 
 import net.minecraft.world.level.block.Block;
@@ -105,6 +106,18 @@ public class CMBlocks {
                     .sound(SoundType.NETHERITE_BLOCK))
             .transform(CMStress.setImpact(8.0))
             .item()
+            .build()
+            .register());
+
+    /** Mekanism: Chemical Injection Chamber. Combiner처럼 Basin 위의 Vat이고, 보조 슬롯 대신 기체 탱크를 갖는다. */
+    public static final BlockEntry<MechanicalInjectionChamberBlock> MECHANICAL_INJECTION_CHAMBER = register(REGISTRATE
+            .block("mechanical_injection_chamber", MechanicalInjectionChamberBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.COLOR_GRAY)
+                    .noOcclusion()
+                    .sound(SoundType.NETHERITE_BLOCK))
+            .transform(CMStress.setImpact(8.0))
+            .item(AssemblyOperatorBlockItem::new)
             .build()
             .register());
 

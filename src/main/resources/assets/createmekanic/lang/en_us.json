@@ -16,5 +16,8 @@
   "createmekanic.recipe.infusing": "Mechanical Infusing",
 
   "block.createmekanic.purification_vibrator": "Purification Vibrator",
-  "createmekanic.recipe.purifying": "Purification"
+  "createmekanic.recipe.purifying": "Purification",
+
+  "block.createmekanic.mechanical_injection_chamber": "Mechanical Injection Chamber",
+  "createmekanic.recipe.injecting": "Mechanical Injecting"
 }

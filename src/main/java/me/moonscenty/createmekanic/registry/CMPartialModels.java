@@ -34,6 +34,11 @@ public class CMPartialModels {
      */
     public static final PartialModel CLOSED_BASIN = block("closed_basin/block");
 
+    /** Mechanical Injection Chamber의 톱니바퀴, 내려찍는 헤드, 몸체의 화살표. */
+    public static final PartialModel MECHANICAL_INJECTION_CHAMBER_COG = block("mechanical_injection_chamber/cog");
+    public static final PartialModel MECHANICAL_INJECTION_CHAMBER_HEAD = block("mechanical_injection_chamber/head");
+    public static final PartialModel MECHANICAL_INJECTION_CHAMBER_ARROWS = block("mechanical_injection_chamber/arrows");
+
     private static PartialModel block(String path) {
         return PartialModel.of(CreateMekanic.asResource("block/" + path));
     }

@@ -12,6 +12,8 @@ import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorRender
 import me.moonscenty.createmekanic.content.enricher.MechanicalEnricherBlockEntity;
 import me.moonscenty.createmekanic.content.infuser.MechanicalMetallurgicInfuserBlockEntity;
 import me.moonscenty.createmekanic.content.infuser.MechanicalMetallurgicInfuserRenderer;
+import me.moonscenty.createmekanic.content.injection.MechanicalInjectionChamberBlockEntity;
+import me.moonscenty.createmekanic.content.injection.MechanicalInjectionChamberRenderer;
 import me.moonscenty.createmekanic.content.vibrator.PurificationVibratorBlockEntity;
 import me.moonscenty.createmekanic.content.vibrator.PurificationVibratorRenderer;
 import me.moonscenty.createmekanic.content.enricher.MechanicalEnricherRenderer;
@@ -59,7 +61,14 @@ public class CMBlockEntityTypes {
             .renderer(() -> PurificationVibratorRenderer::new)
             .register();
 
+    public static final BlockEntityEntry<MechanicalInjectionChamberBlockEntity> MECHANICAL_INJECTION_CHAMBER = REGISTRATE
+            .blockEntity("mechanical_injection_chamber", MechanicalInjectionChamberBlockEntity::new)
+            .validBlocks(CMBlocks.MECHANICAL_INJECTION_CHAMBER)
+            .renderer(() -> MechanicalInjectionChamberRenderer::new)
+            .register();
+
     public static void registerCapabilities(RegisterCapabilitiesEvent event) {
+        MechanicalInjectionChamberBlockEntity.registerCapabilities(event, MECHANICAL_INJECTION_CHAMBER.get());
         PurificationVibratorBlockEntity.registerCapabilities(event, PURIFICATION_VIBRATOR.get());
         MechanicalMetallurgicInfuserBlockEntity.registerCapabilities(event, MECHANICAL_METALLURGIC_INFUSER.get());
         MechanicalCombinerBlockEntity.registerCapabilities(event, MECHANICAL_COMBINER.get());

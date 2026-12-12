@@ -16,5 +16,8 @@
   "createmekanic.recipe.infusing": "기계식 주입",
 
   "block.createmekanic.purification_vibrator": "정제 진동기",
-  "createmekanic.recipe.purifying": "정제"
+  "createmekanic.recipe.purifying": "정제",
+
+  "block.createmekanic.mechanical_injection_chamber": "기계식 주입실",
+  "createmekanic.recipe.injecting": "기계식 화학 주입"
 }

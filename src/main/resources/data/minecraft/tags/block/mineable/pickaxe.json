@@ -6,6 +6,7 @@
     "createmekanic:mechanical_compressor_cradle",
     "createmekanic:mechanical_combiner",
     "createmekanic:mechanical_metallurgic_infuser",
-    "createmekanic:purification_vibrator"
+    "createmekanic:purification_vibrator",
+    "createmekanic:mechanical_injection_chamber"
   ]
 }

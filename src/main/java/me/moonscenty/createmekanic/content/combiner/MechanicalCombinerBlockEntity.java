@@ -28,7 +28,6 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 import net.neoforged.neoforge.items.IItemHandler;
-import net.neoforged.neoforge.items.IItemHandlerModifiable;
 import net.neoforged.neoforge.items.ItemStackHandler;
 
 /**
@@ -81,29 +80,6 @@ public class MechanicalCombinerBlockEntity extends VatBlockEntity {
     }
 
     // --- 레시피 ---------------------------------------------------------------------------------
-
-    /**
-     * Basin의 같은 아이템끼리 합친 목록. Basin은 한 칸에 16개까지라 Mekanism 레시피의 개수 조건을
-     * 한 칸만으로는 못 채울 수 있다.
-     */
-    private static List<ItemStack> pooledInputs(BasinBlockEntity basin) {
-        IItemHandlerModifiable inv = basin.getInputInventory();
-        List<ItemStack> pooled = new ArrayList<>();
-        for (int slot = 0; slot < inv.getSlots(); slot++) {
-            ItemStack stack = inv.getStackInSlot(slot);
-            if (stack.isEmpty())
-                continue;
-            ItemStack existing = pooled.stream()
-                    .filter(p -> ItemStack.isSameItemSameComponents(p, stack))
-                    .findFirst()
-                    .orElse(null);
-            if (existing == null)
-                pooled.add(stack.copy());
-            else
-                existing.grow(stack.getCount());
-        }
-        return pooled;
-    }
 
     /** 레시피의 주 입력에 맞는 Basin 아이템(합친 개수). 없으면 빈 스택. */
     private static ItemStack findMain(List<ItemStack> pooled, CombinerRecipe recipe) {
@@ -182,14 +158,7 @@ public class MechanicalCombinerBlockEntity extends VatBlockEntity {
         if (craft == null)
             return false;
 
-        // 같은 아이템이 여러 칸에 나뉘어 있을 수 있으므로 칸을 돌며 필요한 만큼 뺀다.
-        IItemHandlerModifiable inv = basin.getInputInventory();
-        int remaining = craft.main().getCount();
-        for (int slot = 0; slot < inv.getSlots() && remaining > 0; slot++) {
-            if (!ItemStack.isSameItemSameComponents(inv.getStackInSlot(slot), craft.main()))
-                continue;
-            remaining -= inv.extractItem(slot, remaining, false).getCount();
-        }
+        consumeInput(basin, craft.main());
         extraInv.extractItem(0, craft.extra().getCount(), false);
         basin.acceptOutputs(List.of(craft.result().copy()), List.of(), false);
         return true;

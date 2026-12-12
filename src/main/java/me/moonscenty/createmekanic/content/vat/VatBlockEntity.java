@@ -1,5 +1,7 @@
 package me.moonscenty.createmekanic.content.vat;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Optional;
 
 import com.simibubi.create.content.processing.basin.BasinBlockEntity;
@@ -25,6 +27,7 @@ import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
+import net.neoforged.neoforge.items.IItemHandlerModifiable;
 
 /**
  * {@link VatBlock}의 처리 루프. Create의 {@code MechanicalMixerBlockEntity}를 줄여 옮겼다.
@@ -53,6 +56,40 @@ public abstract class VatBlockEntity extends BasinOperatingBlockEntity {
      * 않으면 아무것도 바꾸지 않고 false를 돌려준다.
      */
     protected abstract boolean applyRecipe(BasinBlockEntity basin, Recipe<?> recipe);
+
+    /**
+     * Basin 입력 칸의 같은 아이템끼리 합친 목록. Basin은 한 칸에 16개까지라 Mekanism 레시피의 개수
+     * 조건을 한 칸만으로는 못 채울 수 있다.
+     */
+    protected static List<ItemStack> pooledInputs(BasinBlockEntity basin) {
+        IItemHandlerModifiable inv = basin.getInputInventory();
+        List<ItemStack> pooled = new ArrayList<>();
+        for (int slot = 0; slot < inv.getSlots(); slot++) {
+            ItemStack stack = inv.getStackInSlot(slot);
+            if (stack.isEmpty())
+                continue;
+            ItemStack existing = pooled.stream()
+                    .filter(p -> ItemStack.isSameItemSameComponents(p, stack))
+                    .findFirst()
+                    .orElse(null);
+            if (existing == null)
+                pooled.add(stack.copy());
+            else
+                existing.grow(stack.getCount());
+        }
+        return pooled;
+    }
+
+    /** 같은 아이템이 여러 칸에 나뉘어 있을 수 있으므로 칸을 돌며 필요한 만큼 뺀다. */
+    protected static void consumeInput(BasinBlockEntity basin, ItemStack used) {
+        IItemHandlerModifiable inv = basin.getInputInventory();
+        int remaining = used.getCount();
+        for (int slot = 0; slot < inv.getSlots() && remaining > 0; slot++) {
+            if (!ItemStack.isSameItemSameComponents(inv.getStackInSlot(slot), used))
+                continue;
+            remaining -= inv.extractItem(slot, remaining, false).getCount();
+        }
+    }
 
     public float getRenderedHeadOffset(float partialTicks) {
         int localTick;
