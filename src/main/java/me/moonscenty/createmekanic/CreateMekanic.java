@@ -21,6 +21,7 @@ import net.minecraft.world.item.CreativeModeTab;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 
 /**
  * Create: Mekanic - Mekanism의 단일 블록 기계를 Create의 회전력으로 구동한다.
@@ -53,6 +54,12 @@ public class CreateMekanic {
 
         // 블록 등록 뒤에 호출해야 setImpact 기본값이 모두 모인 상태로 설정 스펙이 만들어진다.
         CMConfigs.register(modContainer);
+
+        modEventBus.addListener(CreateMekanic::registerCapabilities);
+    }
+
+    private static void registerCapabilities(RegisterCapabilitiesEvent event) {
+        CMBlockEntityTypes.registerCapabilities(event);
     }
 
     public static CreateRegistrate registrate() {

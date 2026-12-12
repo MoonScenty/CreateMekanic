@@ -3,5 +3,9 @@
 
   "block.createmekanic.mechanical_enricher": "기계식 농축기",
   "createmekanic.subtitle.enriching_process": "기계식 농축기 작동",
-  "createmekanic.recipe.enriching": "기계식 농축"
+  "createmekanic.recipe.enriching": "기계식 농축",
+
+  "block.createmekanic.mechanical_compressor": "기계식 압축기",
+  "block.createmekanic.mechanical_compressor_cradle": "기계식 압축기",
+  "createmekanic.recipe.compressing": "기계식 압축"
 }

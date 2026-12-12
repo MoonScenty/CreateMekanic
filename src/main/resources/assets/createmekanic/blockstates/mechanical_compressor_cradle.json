@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "createmekanic:block/mechanical_compressor/cradle" },
+    "facing=east":  { "model": "createmekanic:block/mechanical_compressor/cradle" },
+    "facing=south": { "model": "createmekanic:block/mechanical_compressor/cradle" },
+    "facing=west":  { "model": "createmekanic:block/mechanical_compressor/cradle" }
+  }
+}

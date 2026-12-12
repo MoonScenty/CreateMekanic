@@ -4,9 +4,14 @@ import com.simibubi.create.foundation.data.CreateRegistrate;
 import com.tterrag.registrate.util.entry.BlockEntityEntry;
 
 import me.moonscenty.createmekanic.CreateMekanic;
+import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorBlockEntity;
+import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorCradleBlockEntity;
+import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorRenderer;
 import me.moonscenty.createmekanic.content.enricher.MechanicalEnricherBlockEntity;
 import me.moonscenty.createmekanic.content.enricher.MechanicalEnricherRenderer;
 import me.moonscenty.createmekanic.content.enricher.MechanicalEnricherVisual;
+
+import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 
 public class CMBlockEntityTypes {
 
@@ -18,6 +23,22 @@ public class CMBlockEntityTypes {
             .validBlocks(CMBlocks.MECHANICAL_ENRICHER)
             .renderer(() -> MechanicalEnricherRenderer::new)
             .register();
+
+    public static final BlockEntityEntry<MechanicalCompressorBlockEntity> MECHANICAL_COMPRESSOR = REGISTRATE
+            .blockEntity("mechanical_compressor", MechanicalCompressorBlockEntity::new)
+            .validBlocks(CMBlocks.MECHANICAL_COMPRESSOR)
+            .renderer(() -> MechanicalCompressorRenderer::new)
+            .register();
+
+    public static final BlockEntityEntry<MechanicalCompressorCradleBlockEntity> MECHANICAL_COMPRESSOR_CRADLE = REGISTRATE
+            .blockEntity("mechanical_compressor_cradle", MechanicalCompressorCradleBlockEntity::new)
+            .validBlocks(CMBlocks.MECHANICAL_COMPRESSOR_CRADLE)
+            .register();
+
+    public static void registerCapabilities(RegisterCapabilitiesEvent event) {
+        MechanicalCompressorBlockEntity.registerCapabilities(event, MECHANICAL_COMPRESSOR.get());
+        MechanicalCompressorCradleBlockEntity.registerCapabilities(event, MECHANICAL_COMPRESSOR_CRADLE.get());
+    }
 
     /** 클래스 로딩용. 모드 생성자에서 호출한다. */
     public static void register() {

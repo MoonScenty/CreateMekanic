@@ -10,6 +10,8 @@ import com.tterrag.registrate.util.entry.BlockEntry;
 
 import me.moonscenty.createmekanic.CreateMekanic;
 import me.moonscenty.createmekanic.config.CMStress;
+import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorBlock;
+import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorCradleBlock;
 import me.moonscenty.createmekanic.content.enricher.MechanicalEnricherBlock;
 
 import net.minecraft.world.level.block.Block;
@@ -37,6 +39,30 @@ public class CMBlocks {
             .item(AssemblyOperatorBlockItem::new)
             .build()
             .register());
+
+    /**
+     * Mekanism: Osmium Compressor. 두 칸 깊이의 기계로, 뒤쪽 받침대는 본체가 스스로 놓는다.
+     */
+    public static final BlockEntry<MechanicalCompressorBlock> MECHANICAL_COMPRESSOR = register(REGISTRATE
+            .block("mechanical_compressor", MechanicalCompressorBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.COLOR_GRAY)
+                    .noOcclusion()
+                    .sound(SoundType.NETHERITE_BLOCK))
+            .transform(CMStress.setImpact(8.0))
+            .item()
+            .build()
+            .register());
+
+    /** 압축기의 뒤쪽 절반. 아이템이 없고 본체만 놓는다. 축이 없어 Stress도 받지 않는다. */
+    public static final BlockEntry<MechanicalCompressorCradleBlock> MECHANICAL_COMPRESSOR_CRADLE = REGISTRATE
+            .block("mechanical_compressor_cradle", MechanicalCompressorCradleBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.COLOR_GRAY)
+                    .noOcclusion()
+                    .noLootTable()
+                    .sound(SoundType.NETHERITE_BLOCK))
+            .register();
 
     private static <T extends Block> BlockEntry<T> register(BlockEntry<T> entry) {
         ALL.add(entry);

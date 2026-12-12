@@ -10,6 +10,10 @@ public class CMPartialModels {
     /** Mechanical Enricher의 헤드와 기둥. */
     public static final PartialModel MECHANICAL_ENRICHER_HEAD = block("mechanical_enricher/head");
 
+    /** Mechanical Compressor의 앞쪽 축과 움직이는 헤드. */
+    public static final PartialModel MECHANICAL_COMPRESSOR_SHAFT = block("mechanical_compressor/shaft");
+    public static final PartialModel MECHANICAL_COMPRESSOR_HEAD = block("mechanical_compressor/head");
+
     private static PartialModel block(String path) {
         return PartialModel.of(CreateMekanic.asResource("block/" + path));
     }

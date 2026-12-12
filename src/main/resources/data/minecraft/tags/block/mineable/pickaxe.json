@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "createmekanic:mechanical_enricher"
+    "createmekanic:mechanical_enricher",
+    "createmekanic:mechanical_compressor",
+    "createmekanic:mechanical_compressor_cradle"
   ]
 }

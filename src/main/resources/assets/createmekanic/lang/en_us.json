@@ -3,5 +3,9 @@
 
   "block.createmekanic.mechanical_enricher": "Mechanical Enricher",
   "createmekanic.subtitle.enriching_process": "Mechanical Enricher works",
-  "createmekanic.recipe.enriching": "Mechanical Enriching"
+  "createmekanic.recipe.enriching": "Mechanical Enriching",
+
+  "block.createmekanic.mechanical_compressor": "Mechanical Compressor",
+  "block.createmekanic.mechanical_compressor_cradle": "Mechanical Compressor",
+  "createmekanic.recipe.compressing": "Mechanical Compressing"
 }
