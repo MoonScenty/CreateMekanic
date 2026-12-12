@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "axis=x": { "model": "createmekanic:block/mechanical_reaction_chamber/block" },
+    "axis=z": { "model": "createmekanic:block/mechanical_reaction_chamber/block", "y": 90 }
+  }
+}

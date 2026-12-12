@@ -19,5 +19,8 @@
   "createmekanic.recipe.purifying": "Purification",
 
   "block.createmekanic.mechanical_injection_chamber": "Mechanical Injection Chamber",
-  "createmekanic.recipe.injecting": "Mechanical Injecting"
+  "createmekanic.recipe.injecting": "Mechanical Injecting",
+
+  "block.createmekanic.mechanical_reaction_chamber": "Mechanical Reaction Chamber",
+  "createmekanic.recipe.reacting": "Mechanical Reacting"
 }

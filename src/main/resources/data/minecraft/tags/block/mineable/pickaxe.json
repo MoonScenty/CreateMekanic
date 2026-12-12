@@ -7,6 +7,7 @@
     "createmekanic:mechanical_combiner",
     "createmekanic:mechanical_metallurgic_infuser",
     "createmekanic:purification_vibrator",
-    "createmekanic:mechanical_injection_chamber"
+    "createmekanic:mechanical_injection_chamber",
+    "createmekanic:mechanical_reaction_chamber"
   ]
 }

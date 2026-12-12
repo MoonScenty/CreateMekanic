@@ -16,6 +16,7 @@ import me.moonscenty.createmekanic.compat.jei.category.CompressingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.EnrichingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.InfusingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.InjectingCategory;
+import me.moonscenty.createmekanic.compat.jei.category.ReactingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.PurifyingCategory;
 import me.moonscenty.createmekanic.registry.CMBlocks;
 
@@ -82,6 +83,10 @@ public class CreateMekanicJEI implements IModPlugin {
         categories.add(category("injecting", 177, 70, CMBlocks.MECHANICAL_INJECTION_CHAMBER.get(),
                 InjectingCategory::new, recipesOf(MekanismRecipeType.INJECTING),
                 CMBlocks.MECHANICAL_INJECTION_CHAMBER.get(), AllBlocks.BASIN.get()));
+
+        categories.add(category("reacting", 177, 70, CMBlocks.MECHANICAL_REACTION_CHAMBER.get(),
+                ReactingCategory::new, recipesOf(MekanismRecipeType.REACTION),
+                CMBlocks.MECHANICAL_REACTION_CHAMBER.get(), AllBlocks.BASIN.get()));
 
         registration.addRecipeCategories(categories.toArray(IRecipeCategory[]::new));
     }

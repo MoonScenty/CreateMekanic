@@ -39,6 +39,9 @@ public class CMPartialModels {
     public static final PartialModel MECHANICAL_INJECTION_CHAMBER_HEAD = block("mechanical_injection_chamber/head");
     public static final PartialModel MECHANICAL_INJECTION_CHAMBER_ARROWS = block("mechanical_injection_chamber/arrows");
 
+    /** Mechanical Reaction Chamber를 가로지르는 축. X축 기준으로 그려져 있다. */
+    public static final PartialModel MECHANICAL_REACTION_CHAMBER_SHAFT = block("mechanical_reaction_chamber/shaft");
+
     private static PartialModel block(String path) {
         return PartialModel.of(CreateMekanic.asResource("block/" + path));
     }

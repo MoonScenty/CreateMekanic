@@ -16,6 +16,7 @@ import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorCradle
 import me.moonscenty.createmekanic.content.enricher.MechanicalEnricherBlock;
 import me.moonscenty.createmekanic.content.infuser.MechanicalMetallurgicInfuserBlock;
 import me.moonscenty.createmekanic.content.injection.MechanicalInjectionChamberBlock;
+import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberBlock;
 import me.moonscenty.createmekanic.content.vibrator.PurificationVibratorBlock;
 
 import net.minecraft.world.level.block.Block;
@@ -118,6 +119,21 @@ public class CMBlocks {
                     .sound(SoundType.NETHERITE_BLOCK))
             .transform(CMStress.setImpact(8.0))
             .item(AssemblyOperatorBlockItem::new)
+            .build()
+            .register());
+
+    /**
+     * Mekanism: Pressurized Reaction Chamber. 다른 Vat처럼 한 칸 띄우지 않고 Basin 위에 바로 앉으며,
+     * 반응의 기체 탱크를 직접 갖는다.
+     */
+    public static final BlockEntry<MechanicalReactionChamberBlock> MECHANICAL_REACTION_CHAMBER = register(REGISTRATE
+            .block("mechanical_reaction_chamber", MechanicalReactionChamberBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.COLOR_GRAY)
+                    .noOcclusion()
+                    .sound(SoundType.NETHERITE_BLOCK))
+            .transform(CMStress.setImpact(8.0))
+            .item()
             .build()
             .register());
 

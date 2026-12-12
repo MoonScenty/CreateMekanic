@@ -19,5 +19,8 @@
   "createmekanic.recipe.purifying": "정제",
 
   "block.createmekanic.mechanical_injection_chamber": "기계식 주입실",
-  "createmekanic.recipe.injecting": "기계식 화학 주입"
+  "createmekanic.recipe.injecting": "기계식 화학 주입",
+
+  "block.createmekanic.mechanical_reaction_chamber": "기계식 반응실",
+  "createmekanic.recipe.reacting": "기계식 가압 반응"
 }
