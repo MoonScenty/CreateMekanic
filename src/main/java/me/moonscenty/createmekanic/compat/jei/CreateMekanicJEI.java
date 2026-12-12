@@ -24,6 +24,7 @@ import me.moonscenty.createmekanic.compat.jei.category.InjectingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.ReactingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.OxidizingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.SeparatingCategory;
+import me.moonscenty.createmekanic.compat.jei.category.NutritionalLiquifyingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.PurifyingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.RotaryCategory;
 import me.moonscenty.createmekanic.compat.jei.category.WashingCategory;
@@ -131,6 +132,11 @@ public class CreateMekanicJEI implements IModPlugin {
         categories.add(category("separating", 177, 70, CMBlocks.MECHANICAL_ELECTROLYZER.get(),
                 SeparatingCategory::new, recipesOf(MekanismRecipeType.SEPARATING),
                 CMBlocks.MECHANICAL_ELECTROLYZER.get(), AllBlocks.BASIN.get()));
+
+        // Mekanism도 레시피 파일 없이 음식마다 레시피를 만든다. 목록도 Mekanism의 것을 그대로 받는다.
+        categories.add(category("nutritional_liquifying", 177, 70, CMBlocks.NUTRITIONAL_LIQUID_MIXER.get(),
+                NutritionalLiquifyingCategory::new, NutritionalLiquifyingCategory::recipes,
+                CMBlocks.NUTRITIONAL_LIQUID_MIXER.get(), AllBlocks.BASIN.get()));
 
         registration.addRecipeCategories(categories.toArray(IRecipeCategory[]::new));
     }

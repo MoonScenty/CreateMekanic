@@ -45,5 +45,8 @@
   "createmekanic.recipe.decondensentrating": "기계식 기화",
 
   "block.createmekanic.mechanical_electrolyzer": "기계식 전기 분해기",
-  "createmekanic.recipe.separating": "기계식 전기 분해"
+  "createmekanic.recipe.separating": "기계식 전기 분해",
+
+  "block.createmekanic.nutritional_liquid_mixer": "영양 액체 혼합기",
+  "createmekanic.recipe.nutritional_liquifying": "영양 액화"
 }

@@ -70,6 +70,14 @@ public class CMPartialModels {
     public static final PartialModel MECHANICAL_ELECTROLYZER_POLE = block("mechanical_electrolyzer/pole");
     public static final PartialModel MECHANICAL_ELECTROLYZER_HEAD = block("mechanical_electrolyzer/head");
 
+    /**
+     * Nutritional Liquid Mixer의 톱니바퀴, 막대, 헤드. 톱니바퀴는 Create의 축 없는 톱니바퀴를 이 기계 모델 위에
+     * 맞게 7픽셀 올린 것이다.
+     */
+    public static final PartialModel NUTRITIONAL_LIQUID_MIXER_COGWHEEL = block("nutritional_liquid_mixer/cogwheel");
+    public static final PartialModel NUTRITIONAL_LIQUID_MIXER_POLE = block("nutritional_liquid_mixer/pole");
+    public static final PartialModel NUTRITIONAL_LIQUID_MIXER_HEAD = block("nutritional_liquid_mixer/head");
+
     private static PartialModel block(String path) {
         return PartialModel.of(CreateMekanic.asResource("block/" + path));
     }

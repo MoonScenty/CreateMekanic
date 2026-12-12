@@ -23,6 +23,8 @@ import me.moonscenty.createmekanic.content.injection.MechanicalInjectionChamberR
 import me.moonscenty.createmekanic.content.oxidizer.MechanicalOxidizerBlockEntity;
 import me.moonscenty.createmekanic.content.electrolyzer.MechanicalElectrolyzerBlockEntity;
 import me.moonscenty.createmekanic.content.electrolyzer.MechanicalElectrolyzerRenderer;
+import me.moonscenty.createmekanic.content.nutrition.NutritionalLiquidMixerBlockEntity;
+import me.moonscenty.createmekanic.content.nutrition.NutritionalLiquidMixerRenderer;
 import me.moonscenty.createmekanic.content.oxidizer.MechanicalOxidizerRenderer;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberBlockEntity;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberRenderer;
@@ -129,6 +131,12 @@ public class CMBlockEntityTypes {
             .blockEntity("mechanical_electrolyzer", MechanicalElectrolyzerBlockEntity::new)
             .validBlocks(CMBlocks.MECHANICAL_ELECTROLYZER)
             .renderer(() -> MechanicalElectrolyzerRenderer::new)
+            .register();
+
+    public static final BlockEntityEntry<NutritionalLiquidMixerBlockEntity> NUTRITIONAL_LIQUID_MIXER = REGISTRATE
+            .blockEntity("nutritional_liquid_mixer", NutritionalLiquidMixerBlockEntity::new)
+            .validBlocks(CMBlocks.NUTRITIONAL_LIQUID_MIXER)
+            .renderer(() -> NutritionalLiquidMixerRenderer::new)
             .register();
 
     public static void registerCapabilities(RegisterCapabilitiesEvent event) {

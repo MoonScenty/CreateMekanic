@@ -23,6 +23,7 @@ import me.moonscenty.createmekanic.content.infuser.MechanicalMetallurgicInfuserB
 import me.moonscenty.createmekanic.content.injection.MechanicalInjectionChamberBlock;
 import me.moonscenty.createmekanic.content.oxidizer.MechanicalOxidizerBlock;
 import me.moonscenty.createmekanic.content.electrolyzer.MechanicalElectrolyzerBlock;
+import me.moonscenty.createmekanic.content.nutrition.NutritionalLiquidMixerBlock;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberBlock;
 import me.moonscenty.createmekanic.content.vibrator.PurificationVibratorBlock;
 import me.moonscenty.createmekanic.content.washer.MechanicalWasherBlock;
@@ -255,6 +256,18 @@ public class CMBlocks {
                     .noOcclusion()
                     .sound(SoundType.NETHERITE_BLOCK))
             .transform(CMStress.setImpact(16.0))
+            .item(AssemblyOperatorBlockItem::new)
+            .build()
+            .register());
+
+    /** Mekanism: Nutritional Liquifier. Mechanical Mixer 모양의 Vat으로, Basin의 음식을 Nutritional Paste로 만든다. */
+    public static final BlockEntry<NutritionalLiquidMixerBlock> NUTRITIONAL_LIQUID_MIXER = register(REGISTRATE
+            .block("nutritional_liquid_mixer", NutritionalLiquidMixerBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.COLOR_GRAY)
+                    .noOcclusion()
+                    .sound(SoundType.NETHERITE_BLOCK))
+            .transform(CMStress.setImpact(8.0))
             .item(AssemblyOperatorBlockItem::new)
             .build()
             .register());

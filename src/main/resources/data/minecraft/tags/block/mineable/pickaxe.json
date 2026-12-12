@@ -16,6 +16,7 @@
     "createmekanic:mechanical_oxidizer",
     "createmekanic:mechanical_washer",
     "createmekanic:mechanical_condensentrator",
-    "createmekanic:mechanical_electrolyzer"
+    "createmekanic:mechanical_electrolyzer",
+    "createmekanic:nutritional_liquid_mixer"
   ]
 }
