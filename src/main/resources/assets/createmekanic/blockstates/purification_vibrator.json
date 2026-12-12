@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "createmekanic:block/purification_vibrator/block"
+    },
+    "axis=x": {
+      "model": "createmekanic:block/purification_vibrator/block",
+      "y": 90
+    }
+  }
+}

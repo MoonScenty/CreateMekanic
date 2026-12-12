@@ -13,5 +13,8 @@
   "createmekanic.recipe.combining": "Mechanical Combining",
 
   "block.createmekanic.mechanical_metallurgic_infuser": "Mechanical Metallurgic Infuser",
-  "createmekanic.recipe.infusing": "Mechanical Infusing"
+  "createmekanic.recipe.infusing": "Mechanical Infusing",
+
+  "block.createmekanic.purification_vibrator": "Purification Vibrator",
+  "createmekanic.recipe.purifying": "Purification"
 }

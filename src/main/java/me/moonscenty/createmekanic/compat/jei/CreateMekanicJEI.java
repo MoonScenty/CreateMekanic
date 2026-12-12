@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Supplier;
 
+import com.simibubi.create.AllBlocks;
 import com.simibubi.create.compat.jei.EmptyBackground;
 import com.simibubi.create.compat.jei.ItemIcon;
 import com.simibubi.create.compat.jei.category.CreateRecipeCategory;
@@ -14,6 +15,7 @@ import me.moonscenty.createmekanic.compat.jei.category.CombiningCategory;
 import me.moonscenty.createmekanic.compat.jei.category.CompressingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.EnrichingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.InfusingCategory;
+import me.moonscenty.createmekanic.compat.jei.category.PurifyingCategory;
 import me.moonscenty.createmekanic.registry.CMBlocks;
 
 import mekanism.api.recipes.MekanismRecipe;
@@ -71,6 +73,10 @@ public class CreateMekanicJEI implements IModPlugin {
         categories.add(category("infusing", 177, 70, CMBlocks.MECHANICAL_METALLURGIC_INFUSER.get(),
                 InfusingCategory::new, recipesOf(MekanismRecipeType.METALLURGIC_INFUSING),
                 CMBlocks.MECHANICAL_METALLURGIC_INFUSER.get()));
+
+        categories.add(category("purifying", 177, 103, CMBlocks.PURIFICATION_VIBRATOR.get(),
+                PurifyingCategory::new, recipesOf(MekanismRecipeType.PURIFYING),
+                CMBlocks.PURIFICATION_VIBRATOR.get(), AllBlocks.BASIN.get()));
 
         registration.addRecipeCategories(categories.toArray(IRecipeCategory[]::new));
     }

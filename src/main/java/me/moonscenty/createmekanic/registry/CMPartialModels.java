@@ -25,6 +25,15 @@ public class CMPartialModels {
     public static final PartialModel MECHANICAL_METALLURGIC_INFUSER_BOTTOM = block("mechanical_metallurgic_infuser/bottom");
     public static final PartialModel MECHANICAL_METALLURGIC_INFUSER_COGWHEEL = block("mechanical_metallurgic_infuser/cogwheel");
 
+    /** Purification Vibrator의 흔들리는 윗부분(고정된 받침 위 전부). */
+    public static final PartialModel PURIFICATION_VIBRATOR_HEAD = block("purification_vibrator/head");
+
+    /**
+     * Basin을 품는 기계에 끼운 Basin의 모습. 끼우는 것은 Create의 Basin 아이템 그대로이고, 이것은 그리는
+     * 방식일 뿐이다. 다른 기계가 서 있는 Basin을 바꾸지 않고 닫힌 용기로 보이게 한다.
+     */
+    public static final PartialModel CLOSED_BASIN = block("closed_basin/block");
+
     private static PartialModel block(String path) {
         return PartialModel.of(CreateMekanic.asResource("block/" + path));
     }

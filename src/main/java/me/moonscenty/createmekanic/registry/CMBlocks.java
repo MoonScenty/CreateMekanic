@@ -15,6 +15,7 @@ import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorBlock;
 import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorCradleBlock;
 import me.moonscenty.createmekanic.content.enricher.MechanicalEnricherBlock;
 import me.moonscenty.createmekanic.content.infuser.MechanicalMetallurgicInfuserBlock;
+import me.moonscenty.createmekanic.content.vibrator.PurificationVibratorBlock;
 
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
@@ -89,6 +90,21 @@ public class CMBlocks {
                     .sound(SoundType.COPPER))
             .transform(CMStress.setImpact(8.0))
             .item(AssemblyOperatorBlockItem::new)
+            .build()
+            .register());
+
+    /**
+     * Mekanism: Purification Chamber. Vat이 아니라 Basin을 품고 함께 떠는 진동 테이블이다 -
+     * {@link me.moonscenty.createmekanic.content.vibrator.PurificationVibratorBlockEntity} 참고.
+     */
+    public static final BlockEntry<PurificationVibratorBlock> PURIFICATION_VIBRATOR = register(REGISTRATE
+            .block("purification_vibrator", PurificationVibratorBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.COLOR_GRAY)
+                    .noOcclusion()
+                    .sound(SoundType.NETHERITE_BLOCK))
+            .transform(CMStress.setImpact(8.0))
+            .item()
             .build()
             .register());
 

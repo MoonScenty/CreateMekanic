@@ -13,5 +13,8 @@
   "createmekanic.recipe.combining": "기계식 결합",
 
   "block.createmekanic.mechanical_metallurgic_infuser": "기계식 야금 주입기",
-  "createmekanic.recipe.infusing": "기계식 주입"
+  "createmekanic.recipe.infusing": "기계식 주입",
+
+  "block.createmekanic.purification_vibrator": "정제 진동기",
+  "createmekanic.recipe.purifying": "정제"
 }
