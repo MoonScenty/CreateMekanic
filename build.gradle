@@ -53,6 +53,14 @@ repositories {
             includeGroup 'mekanism'
         }
     }
+    // JEI
+    maven {
+        name = 'BlameJared'
+        url = 'https://maven.blamejared.com'
+        content {
+            includeGroup 'mezz.jei'
+        }
+    }
 }
 
 base {
@@ -150,6 +158,10 @@ dependencies {
 
     // Mekanism (기계 로직·레시피를 재사용하므로 API가 아닌 본체에 의존)
     implementation "mekanism:Mekanism:${mekanism_version}"
+
+    // JEI (선택 의존성: API로만 컴파일하고, 본체는 개발 실행에만 포함해 하위 모드에 전이되지 않게 한다)
+    compileOnly "mezz.jei:jei-${minecraft_version}-neoforge-api:${jei_version}"
+    localRuntime "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.
