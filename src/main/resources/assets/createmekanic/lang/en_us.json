@@ -60,5 +60,8 @@
   "createmekanic.gui.solar_neutron_collector.output": "Output",
   "createmekanic.gui.solar_neutron_collector.empty": "Empty",
   "createmekanic.gui.solar_neutron_collector.sunlit": "In sunlight",
-  "createmekanic.gui.solar_neutron_collector.no_sun": "No sunlight"
+  "createmekanic.gui.solar_neutron_collector.no_sun": "No sunlight",
+
+  "block.createmekanic.mechanical_crusher": "Mechanical Crusher",
+  "createmekanic.recipe.mechanical_crushing": "Mechanical Crushing"
 }

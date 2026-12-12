@@ -20,6 +20,7 @@
     "createmekanic:nutritional_liquid_mixer",
     "createmekanic:mechanical_isotopic_centrifuge",
     "createmekanic:solar_neutron_collector",
-    "createmekanic:solar_neutron_collector_panel"
+    "createmekanic:solar_neutron_collector_panel",
+    "createmekanic:mechanical_crusher"
   ]
 }

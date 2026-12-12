@@ -60,5 +60,8 @@
   "createmekanic.gui.solar_neutron_collector.output": "출력",
   "createmekanic.gui.solar_neutron_collector.empty": "비어 있음",
   "createmekanic.gui.solar_neutron_collector.sunlit": "햇빛을 받는 중",
-  "createmekanic.gui.solar_neutron_collector.no_sun": "햇빛 없음"
+  "createmekanic.gui.solar_neutron_collector.no_sun": "햇빛 없음",
+
+  "block.createmekanic.mechanical_crusher": "기계식 분쇄기",
+  "createmekanic.recipe.mechanical_crushing": "기계식 분쇄"
 }

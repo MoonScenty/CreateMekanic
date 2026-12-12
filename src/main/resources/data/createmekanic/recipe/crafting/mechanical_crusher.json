@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "item": "create:millstone"
+    },
+    "O": {
+      "tag": "c:ingots/osmium"
+    }
+  },
+  "pattern": [
+    " O ",
+    "OMO",
+    " O "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createmekanic:mechanical_crusher"
+  }
+}

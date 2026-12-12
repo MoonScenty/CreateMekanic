@@ -1,5 +1,6 @@
 package me.moonscenty.createmekanic.registry;
 
+import com.simibubi.create.content.kinetics.base.SingleAxisRotatingVisual;
 import com.simibubi.create.foundation.data.CreateRegistrate;
 import com.tterrag.registrate.util.entry.BlockEntityEntry;
 
@@ -28,6 +29,8 @@ import me.moonscenty.createmekanic.content.nutrition.NutritionalLiquidMixerRende
 import me.moonscenty.createmekanic.content.centrifuge.MechanicalIsotopicCentrifugeBlockEntity;
 import me.moonscenty.createmekanic.content.centrifuge.MechanicalIsotopicCentrifugeRenderer;
 import me.moonscenty.createmekanic.content.solar.SolarNeutronCollectorBlockEntity;
+import me.moonscenty.createmekanic.content.crusher.MechanicalCrusherBlockEntity;
+import me.moonscenty.createmekanic.content.crusher.MechanicalCrusherRenderer;
 import me.moonscenty.createmekanic.content.oxidizer.MechanicalOxidizerRenderer;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberBlockEntity;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberRenderer;
@@ -153,7 +156,15 @@ public class CMBlockEntityTypes {
             .validBlocks(CMBlocks.SOLAR_NEUTRON_COLLECTOR)
             .register();
 
+    public static final BlockEntityEntry<MechanicalCrusherBlockEntity> MECHANICAL_CRUSHER = REGISTRATE
+            .blockEntity("mechanical_crusher", MechanicalCrusherBlockEntity::new)
+            .visual(() -> SingleAxisRotatingVisual.of(CMPartialModels.MECHANICAL_CRUSHER_COG), false)
+            .validBlocks(CMBlocks.MECHANICAL_CRUSHER)
+            .renderer(() -> MechanicalCrusherRenderer::new)
+            .register();
+
     public static void registerCapabilities(RegisterCapabilitiesEvent event) {
+        MechanicalCrusherBlockEntity.registerCapabilities(event, MECHANICAL_CRUSHER.get());
         SolarNeutronCollectorBlockEntity.registerCapabilities(event, SOLAR_NEUTRON_COLLECTOR.get());
         MechanicalIsotopicCentrifugeBlockEntity.registerCapabilities(event, MECHANICAL_ISOTOPIC_CENTRIFUGE.get());
         MechanicalElectrolyzerBlockEntity.registerCapabilities(event, MECHANICAL_ELECTROLYZER.get());

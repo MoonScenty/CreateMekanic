@@ -26,6 +26,7 @@ import me.moonscenty.createmekanic.content.electrolyzer.MechanicalElectrolyzerBl
 import me.moonscenty.createmekanic.content.nutrition.NutritionalLiquidMixerBlock;
 import me.moonscenty.createmekanic.content.centrifuge.MechanicalIsotopicCentrifugeBlock;
 import me.moonscenty.createmekanic.content.solar.SolarNeutronCollectorBlock;
+import me.moonscenty.createmekanic.content.crusher.MechanicalCrusherBlock;
 import me.moonscenty.createmekanic.content.solar.SolarNeutronCollectorPanelBlock;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberBlock;
 import me.moonscenty.createmekanic.content.vibrator.PurificationVibratorBlock;
@@ -313,6 +314,19 @@ public class CMBlocks {
                     .noLootTable()
                     .sound(SoundType.NETHERITE_BLOCK))
             .register();
+
+    /**
+     * Mekanism: Crusher. Create Millstone을 옮긴 것으로, 레시피만 Mekanism {@code mekanism:crushing}이다.
+     * 응력도 Millstone과 같다. 이름은 Mekanism 원본과 겹치지 않게 바꿨다.
+     */
+    public static final BlockEntry<MechanicalCrusherBlock> MECHANICAL_CRUSHER = register(REGISTRATE
+            .block("mechanical_crusher", MechanicalCrusherBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.METAL))
+            .transform(CMStress.setImpact(4.0))
+            .item()
+            .build()
+            .register());
 
     private static <T extends Block> BlockEntry<T> register(BlockEntry<T> entry) {
         ALL.add(entry);

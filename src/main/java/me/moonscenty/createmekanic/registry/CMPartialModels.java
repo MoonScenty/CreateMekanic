@@ -34,6 +34,9 @@ public class CMPartialModels {
      */
     public static final PartialModel CLOSED_BASIN = block("closed_basin/block");
 
+    /** Mechanical Crusher 안쪽의 도는 톱니바퀴와 축. Create Millstone 것에 텍스처만 바꿨다. */
+    public static final PartialModel MECHANICAL_CRUSHER_COG = block("mechanical_crusher/inner");
+
     /** Mechanical Injection Chamber의 톱니바퀴, 내려찍는 헤드, 몸체의 화살표. */
     public static final PartialModel MECHANICAL_INJECTION_CHAMBER_COG = block("mechanical_injection_chamber/cog");
     public static final PartialModel MECHANICAL_INJECTION_CHAMBER_HEAD = block("mechanical_injection_chamber/head");
