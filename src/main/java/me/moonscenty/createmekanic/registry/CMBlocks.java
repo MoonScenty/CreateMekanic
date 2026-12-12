@@ -20,6 +20,7 @@ import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorCradle
 import me.moonscenty.createmekanic.content.enricher.MechanicalEnricherBlock;
 import me.moonscenty.createmekanic.content.infuser.MechanicalMetallurgicInfuserBlock;
 import me.moonscenty.createmekanic.content.injection.MechanicalInjectionChamberBlock;
+import me.moonscenty.createmekanic.content.oxidizer.MechanicalOxidizerBlock;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberBlock;
 import me.moonscenty.createmekanic.content.vibrator.PurificationVibratorBlock;
 
@@ -197,6 +198,18 @@ public class CMBlocks {
                     .pushReaction(PushReaction.BLOCK)
                     .sound(SoundType.COPPER))
             .register();
+
+    /** Mekanism: Chemical Oxidizer. Mechanical Crystallizer와 같은 하우징으로, Basin의 아이템을 기체로 만든다. */
+    public static final BlockEntry<MechanicalOxidizerBlock> MECHANICAL_OXIDIZER = register(REGISTRATE
+            .block("mechanical_oxidizer", MechanicalOxidizerBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.COLOR_GRAY)
+                    .noOcclusion()
+                    .sound(SoundType.NETHERITE_BLOCK))
+            .transform(CMStress.setImpact(8.0))
+            .item(AssemblyOperatorBlockItem::new)
+            .build()
+            .register());
 
     private static <T extends Block> BlockEntry<T> register(BlockEntry<T> entry) {
         ALL.add(entry);

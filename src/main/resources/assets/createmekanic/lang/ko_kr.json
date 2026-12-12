@@ -32,5 +32,8 @@
 
   "block.createmekanic.mechanical_chemistry_infuser": "기계식 화학 주입기",
   "block.createmekanic.mechanical_chemistry_infuser_side": "기계식 화학 주입기",
-  "createmekanic.recipe.chemical_infusing": "기계식 화학 혼합"
+  "createmekanic.recipe.chemical_infusing": "기계식 화학 혼합",
+
+  "block.createmekanic.mechanical_oxidizer": "기계식 산화기",
+  "createmekanic.recipe.oxidizing": "기계식 화학 산화"
 }

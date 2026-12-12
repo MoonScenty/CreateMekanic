@@ -20,6 +20,8 @@ import me.moonscenty.createmekanic.content.infuser.MechanicalMetallurgicInfuserB
 import me.moonscenty.createmekanic.content.infuser.MechanicalMetallurgicInfuserRenderer;
 import me.moonscenty.createmekanic.content.injection.MechanicalInjectionChamberBlockEntity;
 import me.moonscenty.createmekanic.content.injection.MechanicalInjectionChamberRenderer;
+import me.moonscenty.createmekanic.content.oxidizer.MechanicalOxidizerBlockEntity;
+import me.moonscenty.createmekanic.content.oxidizer.MechanicalOxidizerRenderer;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberBlockEntity;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberRenderer;
 import me.moonscenty.createmekanic.content.vibrator.PurificationVibratorBlockEntity;
@@ -99,7 +101,14 @@ public class CMBlockEntityTypes {
             .renderer(() -> MechanicalChemistryInfuserRenderer::new)
             .register();
 
+    public static final BlockEntityEntry<MechanicalOxidizerBlockEntity> MECHANICAL_OXIDIZER = REGISTRATE
+            .blockEntity("mechanical_oxidizer", MechanicalOxidizerBlockEntity::new)
+            .validBlocks(CMBlocks.MECHANICAL_OXIDIZER)
+            .renderer(() -> MechanicalOxidizerRenderer::new)
+            .register();
+
     public static void registerCapabilities(RegisterCapabilitiesEvent event) {
+        MechanicalOxidizerBlockEntity.registerCapabilities(event, MECHANICAL_OXIDIZER.get());
         MechanicalChemistryInfuserBlockEntity.registerCapabilities(event, MECHANICAL_CHEMISTRY_INFUSER.get());
         MechanicalDissolutionChamberBlockEntity.registerCapabilities(event, MECHANICAL_DISSOLUTION_CHAMBER.get());
         MechanicalCrystallizerBlockEntity.registerCapabilities(event, MECHANICAL_CRYSTALLIZER.get());

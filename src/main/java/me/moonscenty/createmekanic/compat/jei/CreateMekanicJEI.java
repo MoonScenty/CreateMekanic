@@ -20,6 +20,7 @@ import me.moonscenty.createmekanic.compat.jei.category.InfusingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.CrystallizingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.InjectingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.ReactingCategory;
+import me.moonscenty.createmekanic.compat.jei.category.OxidizingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.PurifyingCategory;
 import me.moonscenty.createmekanic.registry.CMBlocks;
 
@@ -103,6 +104,10 @@ public class CreateMekanicJEI implements IModPlugin {
         categories.add(category("chemical_infusing", 177, 70, CMBlocks.MECHANICAL_CHEMISTRY_INFUSER.get(),
                 ChemicalInfusingCategory::new, recipesOf(MekanismRecipeType.CHEMICAL_INFUSING),
                 CMBlocks.MECHANICAL_CHEMISTRY_INFUSER.get()));
+
+        categories.add(category("oxidizing", 177, 70, CMBlocks.MECHANICAL_OXIDIZER.get(),
+                OxidizingCategory::new, recipesOf(MekanismRecipeType.OXIDIZING),
+                CMBlocks.MECHANICAL_OXIDIZER.get(), AllBlocks.BASIN.get()));
 
         registration.addRecipeCategories(categories.toArray(IRecipeCategory[]::new));
     }

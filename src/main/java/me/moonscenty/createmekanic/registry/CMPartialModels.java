@@ -55,6 +55,11 @@ public class CMPartialModels {
     public static final PartialModel MECHANICAL_CHEMISTRY_INFUSER_LEFT_PIPE = block("mechanical_chemistry_infuser/left_pipe");
     public static final PartialModel MECHANICAL_CHEMISTRY_INFUSER_RIGHT_PIPE = block("mechanical_chemistry_infuser/right_pipe");
 
+    /** Mechanical Oxidizer의 톱니바퀴, 내려찍는 헤드, 몸체의 화살표. Injection Chamber 것을 따로 복사했다. */
+    public static final PartialModel MECHANICAL_OXIDIZER_COG = block("mechanical_oxidizer/cog");
+    public static final PartialModel MECHANICAL_OXIDIZER_HEAD = block("mechanical_oxidizer/head");
+    public static final PartialModel MECHANICAL_OXIDIZER_ARROWS = block("mechanical_oxidizer/arrows");
+
     private static PartialModel block(String path) {
         return PartialModel.of(CreateMekanic.asResource("block/" + path));
     }
