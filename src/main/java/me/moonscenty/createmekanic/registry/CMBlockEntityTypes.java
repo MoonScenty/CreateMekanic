@@ -31,6 +31,8 @@ import me.moonscenty.createmekanic.content.centrifuge.MechanicalIsotopicCentrifu
 import me.moonscenty.createmekanic.content.solar.SolarNeutronCollectorBlockEntity;
 import me.moonscenty.createmekanic.content.crusher.MechanicalCrusherBlockEntity;
 import me.moonscenty.createmekanic.content.crusher.MechanicalCrusherRenderer;
+import me.moonscenty.createmekanic.content.sawmill.MechanicalSawmillBlockEntity;
+import me.moonscenty.createmekanic.content.sawmill.MechanicalSawmillRenderer;
 import me.moonscenty.createmekanic.content.oxidizer.MechanicalOxidizerRenderer;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberBlockEntity;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberRenderer;
@@ -163,7 +165,16 @@ public class CMBlockEntityTypes {
             .renderer(() -> MechanicalCrusherRenderer::new)
             .register();
 
+    /** 축은 Flywheel이 Create의 축 모델로 돌리고, 톱날과 아이템은 렌더러가 그린다. Create 톱과 같다. */
+    public static final BlockEntityEntry<MechanicalSawmillBlockEntity> MECHANICAL_SAWMILL = REGISTRATE
+            .blockEntity("mechanical_sawmill", MechanicalSawmillBlockEntity::new)
+            .visual(() -> SingleAxisRotatingVisual::shaft)
+            .validBlocks(CMBlocks.MECHANICAL_SAWMILL)
+            .renderer(() -> MechanicalSawmillRenderer::new)
+            .register();
+
     public static void registerCapabilities(RegisterCapabilitiesEvent event) {
+        MechanicalSawmillBlockEntity.registerCapabilities(event, MECHANICAL_SAWMILL.get());
         MechanicalCrusherBlockEntity.registerCapabilities(event, MECHANICAL_CRUSHER.get());
         SolarNeutronCollectorBlockEntity.registerCapabilities(event, SOLAR_NEUTRON_COLLECTOR.get());
         MechanicalIsotopicCentrifugeBlockEntity.registerCapabilities(event, MECHANICAL_ISOTOPIC_CENTRIFUGE.get());

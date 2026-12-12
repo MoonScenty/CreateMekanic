@@ -28,6 +28,7 @@ import me.moonscenty.createmekanic.compat.jei.category.NutritionalLiquifyingCate
 import me.moonscenty.createmekanic.compat.jei.category.CentrifugingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.ActivatingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.MechanicalCrushingCategory;
+import me.moonscenty.createmekanic.compat.jei.category.MechanicalSawingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.PurifyingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.RotaryCategory;
 import me.moonscenty.createmekanic.compat.jei.category.WashingCategory;
@@ -154,6 +155,11 @@ public class CreateMekanicJEI implements IModPlugin {
         categories.add(category("mechanical_crushing", 177, 53, CMBlocks.MECHANICAL_CRUSHER.get(),
                 MechanicalCrushingCategory::new, recipesOf(MekanismRecipeType.CRUSHING),
                 CMBlocks.MECHANICAL_CRUSHER.get()));
+
+        // Create Sawing 화면과 같은 크기.
+        categories.add(category("mechanical_sawing", 177, 70, CMBlocks.MECHANICAL_SAWMILL.get(),
+                MechanicalSawingCategory::new, recipesOf(MekanismRecipeType.SAWING),
+                CMBlocks.MECHANICAL_SAWMILL.get()));
 
         registration.addRecipeCategories(categories.toArray(IRecipeCategory[]::new));
     }

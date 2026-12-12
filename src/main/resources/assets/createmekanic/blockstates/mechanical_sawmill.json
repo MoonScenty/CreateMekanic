@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "axis_along_first=false,flipped=false": {
+      "model": "createmekanic:block/mechanical_sawmill/block"
+    },
+    "axis_along_first=false,flipped=true": {
+      "model": "createmekanic:block/mechanical_sawmill/block",
+      "y": 180
+    },
+    "axis_along_first=true,flipped=false": {
+      "model": "createmekanic:block/mechanical_sawmill/block",
+      "y": 270
+    },
+    "axis_along_first=true,flipped=true": {
+      "model": "createmekanic:block/mechanical_sawmill/block",
+      "y": 90
+    }
+  }
+}

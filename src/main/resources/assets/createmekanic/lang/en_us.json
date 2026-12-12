@@ -63,5 +63,8 @@
   "createmekanic.gui.solar_neutron_collector.no_sun": "No sunlight",
 
   "block.createmekanic.mechanical_crusher": "Mechanical Crusher",
-  "createmekanic.recipe.mechanical_crushing": "Mechanical Crushing"
+  "createmekanic.recipe.mechanical_crushing": "Mechanical Crushing",
+
+  "block.createmekanic.mechanical_sawmill": "Mechanical Sawmill",
+  "createmekanic.recipe.mechanical_sawing": "Mechanical Sawing"
 }

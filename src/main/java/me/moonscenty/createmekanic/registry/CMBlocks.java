@@ -27,11 +27,13 @@ import me.moonscenty.createmekanic.content.nutrition.NutritionalLiquidMixerBlock
 import me.moonscenty.createmekanic.content.centrifuge.MechanicalIsotopicCentrifugeBlock;
 import me.moonscenty.createmekanic.content.solar.SolarNeutronCollectorBlock;
 import me.moonscenty.createmekanic.content.crusher.MechanicalCrusherBlock;
+import me.moonscenty.createmekanic.content.sawmill.MechanicalSawmillBlock;
 import me.moonscenty.createmekanic.content.solar.SolarNeutronCollectorPanelBlock;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberBlock;
 import me.moonscenty.createmekanic.content.vibrator.PurificationVibratorBlock;
 import me.moonscenty.createmekanic.content.washer.MechanicalWasherBlock;
 
+import net.minecraft.client.renderer.RenderType;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.material.MapColor;
@@ -323,6 +325,20 @@ public class CMBlocks {
             .block("mechanical_crusher", MechanicalCrusherBlock::new)
             .initialProperties(SharedProperties::stone)
             .properties(p -> p.mapColor(MapColor.METAL))
+            .transform(CMStress.setImpact(4.0))
+            .item()
+            .build()
+            .register());
+
+    /**
+     * Mekanism: Precision Sawmill. Create Mechanical Saw를 옮긴 것으로, 늘 위를 보고 지나가는 아이템을 가공만 한다.
+     * 레시피는 Mekanism {@code mekanism:sawing}이다. 응력은 Create 톱과 같다. 이름은 Mekanism 원본과 겹치지 않게 바꿨다.
+     */
+    public static final BlockEntry<MechanicalSawmillBlock> MECHANICAL_SAWMILL = register(REGISTRATE
+            .block("mechanical_sawmill", MechanicalSawmillBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.PODZOL))
+            .addLayer(() -> RenderType::cutoutMipped)
             .transform(CMStress.setImpact(4.0))
             .item()
             .build()

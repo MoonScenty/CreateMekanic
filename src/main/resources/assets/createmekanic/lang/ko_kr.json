@@ -63,5 +63,8 @@
   "createmekanic.gui.solar_neutron_collector.no_sun": "햇빛 없음",
 
   "block.createmekanic.mechanical_crusher": "기계식 분쇄기",
-  "createmekanic.recipe.mechanical_crushing": "기계식 분쇄"
+  "createmekanic.recipe.mechanical_crushing": "기계식 분쇄",
+
+  "block.createmekanic.mechanical_sawmill": "기계식 제재기",
+  "createmekanic.recipe.mechanical_sawing": "기계식 제재"
 }
