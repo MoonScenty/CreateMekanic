@@ -10,5 +10,8 @@
   "createmekanic.recipe.compressing": "Mechanical Compressing",
 
   "block.createmekanic.mechanical_combiner": "Mechanical Combiner",
-  "createmekanic.recipe.combining": "Mechanical Combining"
+  "createmekanic.recipe.combining": "Mechanical Combining",
+
+  "block.createmekanic.mechanical_metallurgic_infuser": "Mechanical Metallurgic Infuser",
+  "createmekanic.recipe.infusing": "Mechanical Infusing"
 }

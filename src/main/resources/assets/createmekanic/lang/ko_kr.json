@@ -10,5 +10,8 @@
   "createmekanic.recipe.compressing": "기계식 압축",
 
   "block.createmekanic.mechanical_combiner": "기계식 결합기",
-  "createmekanic.recipe.combining": "기계식 결합"
+  "createmekanic.recipe.combining": "기계식 결합",
+
+  "block.createmekanic.mechanical_metallurgic_infuser": "기계식 야금 주입기",
+  "createmekanic.recipe.infusing": "기계식 주입"
 }

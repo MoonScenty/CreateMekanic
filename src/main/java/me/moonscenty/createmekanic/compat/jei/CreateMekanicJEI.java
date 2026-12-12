@@ -13,6 +13,7 @@ import me.moonscenty.createmekanic.CreateMekanic;
 import me.moonscenty.createmekanic.compat.jei.category.CombiningCategory;
 import me.moonscenty.createmekanic.compat.jei.category.CompressingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.EnrichingCategory;
+import me.moonscenty.createmekanic.compat.jei.category.InfusingCategory;
 import me.moonscenty.createmekanic.registry.CMBlocks;
 
 import mekanism.api.recipes.MekanismRecipe;
@@ -66,6 +67,10 @@ public class CreateMekanicJEI implements IModPlugin {
         categories.add(category("combining", 177, 70, CMBlocks.MECHANICAL_COMBINER.get(),
                 CombiningCategory::new, recipesOf(MekanismRecipeType.COMBINING),
                 CMBlocks.MECHANICAL_COMBINER.get()));
+
+        categories.add(category("infusing", 177, 70, CMBlocks.MECHANICAL_METALLURGIC_INFUSER.get(),
+                InfusingCategory::new, recipesOf(MekanismRecipeType.METALLURGIC_INFUSING),
+                CMBlocks.MECHANICAL_METALLURGIC_INFUSER.get()));
 
         registration.addRecipeCategories(categories.toArray(IRecipeCategory[]::new));
     }

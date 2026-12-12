@@ -10,6 +10,8 @@ import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorBlockE
 import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorCradleBlockEntity;
 import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorRenderer;
 import me.moonscenty.createmekanic.content.enricher.MechanicalEnricherBlockEntity;
+import me.moonscenty.createmekanic.content.infuser.MechanicalMetallurgicInfuserBlockEntity;
+import me.moonscenty.createmekanic.content.infuser.MechanicalMetallurgicInfuserRenderer;
 import me.moonscenty.createmekanic.content.enricher.MechanicalEnricherRenderer;
 import me.moonscenty.createmekanic.content.enricher.MechanicalEnricherVisual;
 
@@ -43,7 +45,14 @@ public class CMBlockEntityTypes {
             .renderer(() -> MechanicalCombinerRenderer::new)
             .register();
 
+    public static final BlockEntityEntry<MechanicalMetallurgicInfuserBlockEntity> MECHANICAL_METALLURGIC_INFUSER = REGISTRATE
+            .blockEntity("mechanical_metallurgic_infuser", MechanicalMetallurgicInfuserBlockEntity::new)
+            .validBlocks(CMBlocks.MECHANICAL_METALLURGIC_INFUSER)
+            .renderer(() -> MechanicalMetallurgicInfuserRenderer::new)
+            .register();
+
     public static void registerCapabilities(RegisterCapabilitiesEvent event) {
+        MechanicalMetallurgicInfuserBlockEntity.registerCapabilities(event, MECHANICAL_METALLURGIC_INFUSER.get());
         MechanicalCombinerBlockEntity.registerCapabilities(event, MECHANICAL_COMBINER.get());
         MechanicalCompressorBlockEntity.registerCapabilities(event, MECHANICAL_COMPRESSOR.get());
         MechanicalCompressorCradleBlockEntity.registerCapabilities(event, MECHANICAL_COMPRESSOR_CRADLE.get());

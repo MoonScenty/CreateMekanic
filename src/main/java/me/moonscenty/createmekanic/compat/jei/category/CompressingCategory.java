@@ -6,7 +6,7 @@ import com.simibubi.create.compat.jei.category.CreateRecipeCategory;
 import com.simibubi.create.foundation.gui.AllGuiTextures;
 
 import me.moonscenty.createmekanic.compat.jei.category.animation.AnimatedMechanicalCompressor;
-import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorBlockEntity;
+import me.moonscenty.createmekanic.foundation.MekanismRecipes;
 import me.moonscenty.createmekanic.foundation.gui.CMGuiTextures;
 
 import mekanism.api.chemical.ChemicalStack;
@@ -53,7 +53,7 @@ public class CompressingCategory extends CreateRecipeCategory<ItemStackChemicalT
 
         List<ChemicalStack> chemicals = recipe.getChemicalInput().getRepresentations();
         if (!chemicals.isEmpty()) {
-            long total = MechanicalCompressorBlockEntity.totalChemicalCost(recipe, chemicals.get(0));
+            long total = MekanismRecipes.totalChemicalCost(recipe, chemicals.get(0));
             // Mekanism이 전역으로 등록한 렌더러는 양을 표시하지 않으므로 직접 지정한다.
             builder.addSlot(RecipeIngredientRole.INPUT, CHEMICAL_X, CHEMICAL_Y)
                     .setBackground(getRenderedSlot(), -1, -1)

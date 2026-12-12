@@ -14,6 +14,7 @@ import me.moonscenty.createmekanic.content.combiner.MechanicalCombinerBlock;
 import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorBlock;
 import me.moonscenty.createmekanic.content.compressor.MechanicalCompressorCradleBlock;
 import me.moonscenty.createmekanic.content.enricher.MechanicalEnricherBlock;
+import me.moonscenty.createmekanic.content.infuser.MechanicalMetallurgicInfuserBlock;
 
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
@@ -72,6 +73,20 @@ public class CMBlocks {
             .properties(p -> p.mapColor(MapColor.COLOR_GRAY)
                     .noOcclusion()
                     .sound(SoundType.NETHERITE_BLOCK))
+            .transform(CMStress.setImpact(8.0))
+            .item(AssemblyOperatorBlockItem::new)
+            .build()
+            .register());
+
+    /**
+     * Mekanism: Metallurgic Infuser. 돌려야 움직이는 Spout로, 아래 Depot·벨트 위 아이템에 주입 물질을 떨어뜨린다.
+     */
+    public static final BlockEntry<MechanicalMetallurgicInfuserBlock> MECHANICAL_METALLURGIC_INFUSER = register(REGISTRATE
+            .block("mechanical_metallurgic_infuser", MechanicalMetallurgicInfuserBlock::new)
+            .initialProperties(SharedProperties::copperMetal)
+            .properties(p -> p.mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
+                    .noOcclusion()
+                    .sound(SoundType.COPPER))
             .transform(CMStress.setImpact(8.0))
             .item(AssemblyOperatorBlockItem::new)
             .build()

@@ -19,6 +19,12 @@ public class CMPartialModels {
     public static final PartialModel MECHANICAL_COMBINER_POLE = block("mechanical_combiner/pole");
     public static final PartialModel MECHANICAL_COMBINER_COGWHEEL = block("mechanical_combiner/cogwheel");
 
+    /** Mechanical Metallurgic Infuser의 노즐 세 마디(작동 중 벌어진다)와 톱니바퀴. */
+    public static final PartialModel MECHANICAL_METALLURGIC_INFUSER_TOP = block("mechanical_metallurgic_infuser/top");
+    public static final PartialModel MECHANICAL_METALLURGIC_INFUSER_MIDDLE = block("mechanical_metallurgic_infuser/middle");
+    public static final PartialModel MECHANICAL_METALLURGIC_INFUSER_BOTTOM = block("mechanical_metallurgic_infuser/bottom");
+    public static final PartialModel MECHANICAL_METALLURGIC_INFUSER_COGWHEEL = block("mechanical_metallurgic_infuser/cogwheel");
+
     private static PartialModel block(String path) {
         return PartialModel.of(CreateMekanic.asResource("block/" + path));
     }

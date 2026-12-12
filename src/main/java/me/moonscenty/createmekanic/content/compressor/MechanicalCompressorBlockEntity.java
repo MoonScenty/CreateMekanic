@@ -8,6 +8,7 @@ import com.simibubi.create.content.kinetics.base.KineticBlockEntity;
 import com.simibubi.create.foundation.blockEntity.behaviour.BlockEntityBehaviour;
 import com.simibubi.create.foundation.item.ItemHelper;
 
+import me.moonscenty.createmekanic.foundation.MekanismRecipes;
 import me.moonscenty.createmekanic.foundation.SidedChemicalAccess;
 
 import mekanism.api.Action;
@@ -157,12 +158,6 @@ public class MechanicalCompressorBlockEntity extends KineticBlockEntity implemen
         return MekanismRecipeType.COMPRESSING.getInputCache().findFirstRecipe(level, target, chemical);
     }
 
-    /** 한 번 누를 때 소모하는 화학 물질 양. 틱당 소모 레시피는 Mekanism의 기본 가공 시간만큼 곱한다. */
-    public static long totalChemicalCost(ItemStackChemicalToItemStackRecipe recipe, ChemicalStack chemical) {
-        long amount = recipe.getChemicalInput().getNeededAmount(chemical);
-        return recipe.perTickUsage() ? amount * TileEntityAdvancedElectricMachine.BASE_TICKS_REQUIRED : amount;
-    }
-
     /**
      * 화학 변환 슬롯의 아이템 하나를 탱크에 넣는다. 변환량이 전부 들어갈 때만 한다 - 반만 들어가면 나머지가
      * 증발하므로, Mekanism처럼 그런 아이템은 슬롯에 남겨 둔다.
@@ -241,7 +236,7 @@ public class MechanicalCompressorBlockEntity extends KineticBlockEntity implemen
     /** 탱크에 이번 한 번 누를 양이 전부 있는지. */
     private boolean hasChemicalFor(ItemStackChemicalToItemStackRecipe recipe) {
         ChemicalStack chemical = chemicalTank.getStack();
-        return recipe.getChemicalInput().testType(chemical) && chemical.getAmount() >= totalChemicalCost(recipe, chemical);
+        return recipe.getChemicalInput().testType(chemical) && chemical.getAmount() >= MekanismRecipes.totalChemicalCost(recipe, chemical);
     }
 
     private void start() {
@@ -264,7 +259,7 @@ public class MechanicalCompressorBlockEntity extends KineticBlockEntity implemen
         ItemStack result = recipe.getOutput(usedItem, recipe.getChemicalInput().getMatchingInstance(chemical));
 
         inventory.extractItem(TARGET_SLOT, usedItem.getCount(), false);
-        chemicalTank.extract(totalChemicalCost(recipe, chemical), Action.EXECUTE, AutomationType.INTERNAL);
+        chemicalTank.extract(MekanismRecipes.totalChemicalCost(recipe, chemical), Action.EXECUTE, AutomationType.INTERNAL);
 
         ItemStack held = inventory.getStackInSlot(OUTPUT_SLOT);
         if (held.isEmpty())
