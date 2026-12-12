@@ -59,6 +59,7 @@ repositories {
         url = 'https://maven.blamejared.com'
         content {
             includeGroup 'mezz.jei'
+            includeGroup 'net.mezzdev.config'
         }
     }
 }
@@ -202,6 +203,11 @@ publishing {
             url "file://${project.projectDir}/repo"
         }
     }
+}
+
+// MIT 고지를 배포 jar에 함께 넣는다 (이 모드와 Create에서 가져온 코드 모두).
+tasks.named('jar', Jar).configure {
+    from('LICENSE', 'LICENSE-THIRD-PARTY.md')
 }
 
 tasks.withType(JavaCompile).configureEach {

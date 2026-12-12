@@ -1,3 +1,7 @@
 {
-  "itemGroup.createmekanic": "Create: Mekanic"
+  "itemGroup.createmekanic": "Create: Mekanic",
+
+  "block.createmekanic.mechanical_enricher": "기계식 농축기",
+  "createmekanic.subtitle.enriching_process": "기계식 농축기 작동",
+  "createmekanic.recipe.enriching": "기계식 농축"
 }

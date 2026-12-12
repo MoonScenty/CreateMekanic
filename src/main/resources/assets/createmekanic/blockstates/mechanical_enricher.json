@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "createmekanic:block/mechanical_enricher/block"
+    },
+    "facing=east": {
+      "model": "createmekanic:block/mechanical_enricher/block",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "createmekanic:block/mechanical_enricher/block",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "createmekanic:block/mechanical_enricher/block",
+      "y": 270
+    }
+  }
+}

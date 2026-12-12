@@ -1,3 +1,7 @@
 {
-  "itemGroup.createmekanic": "Create: Mekanic"
+  "itemGroup.createmekanic": "Create: Mekanic",
+
+  "block.createmekanic.mechanical_enricher": "Mechanical Enricher",
+  "createmekanic.subtitle.enriching_process": "Mechanical Enricher works",
+  "createmekanic.recipe.enriching": "Mechanical Enriching"
 }

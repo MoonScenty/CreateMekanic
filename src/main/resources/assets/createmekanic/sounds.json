@@ -1,0 +1,14 @@
+{
+  "enriching_process": {
+    "sounds": [
+      {
+        "type": "file",
+        "name": "createmekanic:enriching_process",
+        "attenuation_distance": 16,
+        "stream": false,
+        "replace": false
+      }
+    ],
+    "subtitle": "createmekanic.subtitle.enriching_process"
+  }
+}

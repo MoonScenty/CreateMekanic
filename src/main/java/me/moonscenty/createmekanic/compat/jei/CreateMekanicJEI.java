@@ -1,0 +1,98 @@
+package me.moonscenty.createmekanic.compat.jei;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.function.Supplier;
+
+import com.simibubi.create.compat.jei.EmptyBackground;
+import com.simibubi.create.compat.jei.ItemIcon;
+import com.simibubi.create.compat.jei.category.CreateRecipeCategory;
+import com.simibubi.create.compat.jei.category.CreateRecipeCategory.Info;
+
+import me.moonscenty.createmekanic.CreateMekanic;
+import me.moonscenty.createmekanic.compat.jei.category.EnrichingCategory;
+import me.moonscenty.createmekanic.registry.CMBlocks;
+
+import mekanism.api.recipes.MekanismRecipe;
+import mekanism.common.recipe.IMekanismRecipeTypeProvider;
+import mekanism.common.recipe.MekanismRecipeType;
+import mezz.jei.api.IModPlugin;
+import mezz.jei.api.JeiPlugin;
+import mezz.jei.api.recipe.RecipeType;
+import mezz.jei.api.recipe.category.IRecipeCategory;
+import mezz.jei.api.registration.IRecipeCatalystRegistration;
+import mezz.jei.api.registration.IRecipeCategoryRegistration;
+import mezz.jei.api.registration.IRecipeRegistration;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.multiplayer.ClientLevel;
+import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.crafting.Recipe;
+import net.minecraft.world.item.crafting.RecipeHolder;
+import net.minecraft.world.item.crafting.RecipeInput;
+import net.minecraft.world.level.ItemLike;
+
+/**
+ * JEI 연동.
+ *
+ * <p>카테고리는 Create의 {@code CreateRecipeCategory}를 상속해 Create 레시피 목록과 같은 모습으로
+ * 보이게 한다. 레시피는 이 모드의 것이 아니라 Mekanism 레시피 타입에서 그대로 읽는다.</p>
+ */
+@JeiPlugin
+public class CreateMekanicJEI implements IModPlugin {
+
+    private final List<CreateRecipeCategory<?>> categories = new ArrayList<>();
+
+    @Override
+    public ResourceLocation getPluginUid() {
+        return CreateMekanic.asResource("jei_plugin");
+    }
+
+    @Override
+    public void registerCategories(IRecipeCategoryRegistration registration) {
+        categories.clear();
+
+        categories.add(category("enriching", 177, 70, CMBlocks.MECHANICAL_ENRICHER.get(),
+                EnrichingCategory::new, recipesOf(MekanismRecipeType.ENRICHING),
+                CMBlocks.MECHANICAL_ENRICHER.get()));
+
+        registration.addRecipeCategories(categories.toArray(IRecipeCategory[]::new));
+    }
+
+    @Override
+    public void registerRecipes(IRecipeRegistration registration) {
+        categories.forEach(category -> category.registerRecipes(registration));
+    }
+
+    @Override
+    public void registerRecipeCatalysts(IRecipeCatalystRegistration registration) {
+        categories.forEach(category -> category.registerCatalysts(registration));
+    }
+
+    private static <T extends Recipe<?>> CreateRecipeCategory<T> category(String name, int width, int height,
+            ItemLike icon, CreateRecipeCategory.Factory<T> factory, Supplier<List<RecipeHolder<T>>> recipes,
+            ItemLike... catalysts) {
+
+        ResourceLocation id = CreateMekanic.asResource(name);
+        List<Supplier<? extends ItemStack>> catalystStacks = new ArrayList<>();
+        for (ItemLike catalyst : catalysts)
+            catalystStacks.add(() -> new ItemStack(catalyst));
+
+        return factory.create(new Info<>(RecipeType.createRecipeHolderType(id),
+                Component.translatable(id.getNamespace() + ".recipe." + id.getPath()),
+                new EmptyBackground(width, height), new ItemIcon(() -> new ItemStack(icon)), recipes,
+                catalystStacks));
+    }
+
+    /** Mekanism 레시피 타입의 레시피 목록. JEI는 월드 접속 뒤에 묻지만, 월드가 없으면 빈 목록을 준다. */
+    private static <I extends RecipeInput, T extends MekanismRecipe<I>> Supplier<List<RecipeHolder<T>>> recipesOf(
+            IMekanismRecipeTypeProvider<I, T, ?> recipeType) {
+        return () -> {
+            ClientLevel level = Minecraft.getInstance().level;
+            if (level == null)
+                return List.of();
+            return recipeType.getRecipes(level);
+        };
+    }
+}
