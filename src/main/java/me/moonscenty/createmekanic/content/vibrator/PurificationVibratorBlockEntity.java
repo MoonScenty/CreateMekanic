@@ -161,7 +161,12 @@ public class PurificationVibratorBlockEntity extends BasinCarryingBlockEntity im
     public float getShakeOffset(float renderTime) {
         if (!running)
             return 0;
-        float frequency = 0.6f + Math.min(Math.abs(getSpeed()) / 128f, 1f) * 0.8f;
+        return shakeOffset(renderTime, getSpeed());
+    }
+
+    /** 주어진 회전 속도(RPM)로 돌 때의 흔들린 정도. JEI 애니메이션도 이 식을 쓴다. */
+    public static float shakeOffset(float renderTime, float speed) {
+        float frequency = 0.6f + Math.min(Math.abs(speed) / 128f, 1f) * 0.8f;
         return Mth.sin(renderTime * frequency) * SHAKE_AMPLITUDE;
     }
 
