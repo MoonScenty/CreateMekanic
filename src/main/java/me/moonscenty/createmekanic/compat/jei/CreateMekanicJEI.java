@@ -23,6 +23,7 @@ import me.moonscenty.createmekanic.compat.jei.category.CrystallizingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.InjectingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.ReactingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.OxidizingCategory;
+import me.moonscenty.createmekanic.compat.jei.category.SeparatingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.PurifyingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.RotaryCategory;
 import me.moonscenty.createmekanic.compat.jei.category.WashingCategory;
@@ -126,6 +127,10 @@ public class CreateMekanicJEI implements IModPlugin {
         categories.add(category("decondensentrating", 177, 103, CMBlocks.MECHANICAL_CONDENSENTRATOR.get(),
                 RotaryCategory::decondensentrating, rotaryRecipes(false),
                 CMBlocks.MECHANICAL_CONDENSENTRATOR.get(), AllBlocks.BASIN.get(), AllBlocks.BLAZE_BURNER.get()));
+
+        categories.add(category("separating", 177, 70, CMBlocks.MECHANICAL_ELECTROLYZER.get(),
+                SeparatingCategory::new, recipesOf(MekanismRecipeType.SEPARATING),
+                CMBlocks.MECHANICAL_ELECTROLYZER.get(), AllBlocks.BASIN.get()));
 
         registration.addRecipeCategories(categories.toArray(IRecipeCategory[]::new));
     }

@@ -22,6 +22,7 @@ import me.moonscenty.createmekanic.content.enricher.MechanicalEnricherBlock;
 import me.moonscenty.createmekanic.content.infuser.MechanicalMetallurgicInfuserBlock;
 import me.moonscenty.createmekanic.content.injection.MechanicalInjectionChamberBlock;
 import me.moonscenty.createmekanic.content.oxidizer.MechanicalOxidizerBlock;
+import me.moonscenty.createmekanic.content.electrolyzer.MechanicalElectrolyzerBlock;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberBlock;
 import me.moonscenty.createmekanic.content.vibrator.PurificationVibratorBlock;
 import me.moonscenty.createmekanic.content.washer.MechanicalWasherBlock;
@@ -240,6 +241,21 @@ public class CMBlocks {
                     .sound(SoundType.NETHERITE_BLOCK))
             .transform(CMStress.setImpact(16.0))
             .item()
+            .build()
+            .register());
+
+    /**
+     * Mekanism: Electrolytic Separator. 톱니바퀴 대신 옆면을 가로지르는 축으로 돌리는 Vat으로, Basin의 유체를
+     * 두 기체로 갈라 축 좌우 면의 탱크에 따로 담는다.
+     */
+    public static final BlockEntry<MechanicalElectrolyzerBlock> MECHANICAL_ELECTROLYZER = register(REGISTRATE
+            .block("mechanical_electrolyzer", MechanicalElectrolyzerBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.COLOR_GRAY)
+                    .noOcclusion()
+                    .sound(SoundType.NETHERITE_BLOCK))
+            .transform(CMStress.setImpact(16.0))
+            .item(AssemblyOperatorBlockItem::new)
             .build()
             .register());
 

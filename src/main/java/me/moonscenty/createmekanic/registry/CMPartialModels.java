@@ -66,6 +66,10 @@ public class CMPartialModels {
     /** Mechanical Condensentrator의 테이블 - Dissolution Chamber의 것을 뒤집었다. */
     public static final PartialModel MECHANICAL_CONDENSENTRATOR_HEAD = block("mechanical_condensentrator/head");
 
+    /** Mechanical Electrolyzer의 막대와 헤드. Create Mixer의 것을 따로 복사해 고쳤다. */
+    public static final PartialModel MECHANICAL_ELECTROLYZER_POLE = block("mechanical_electrolyzer/pole");
+    public static final PartialModel MECHANICAL_ELECTROLYZER_HEAD = block("mechanical_electrolyzer/head");
+
     private static PartialModel block(String path) {
         return PartialModel.of(CreateMekanic.asResource("block/" + path));
     }

@@ -42,5 +42,8 @@
 
   "block.createmekanic.mechanical_condensentrator": "기계식 응축기",
   "createmekanic.recipe.condensentrating": "기계식 응축",
-  "createmekanic.recipe.decondensentrating": "기계식 기화"
+  "createmekanic.recipe.decondensentrating": "기계식 기화",
+
+  "block.createmekanic.mechanical_electrolyzer": "기계식 전기 분해기",
+  "createmekanic.recipe.separating": "기계식 전기 분해"
 }

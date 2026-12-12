@@ -21,6 +21,8 @@ import me.moonscenty.createmekanic.content.infuser.MechanicalMetallurgicInfuserR
 import me.moonscenty.createmekanic.content.injection.MechanicalInjectionChamberBlockEntity;
 import me.moonscenty.createmekanic.content.injection.MechanicalInjectionChamberRenderer;
 import me.moonscenty.createmekanic.content.oxidizer.MechanicalOxidizerBlockEntity;
+import me.moonscenty.createmekanic.content.electrolyzer.MechanicalElectrolyzerBlockEntity;
+import me.moonscenty.createmekanic.content.electrolyzer.MechanicalElectrolyzerRenderer;
 import me.moonscenty.createmekanic.content.oxidizer.MechanicalOxidizerRenderer;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberBlockEntity;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberRenderer;
@@ -123,7 +125,14 @@ public class CMBlockEntityTypes {
             .renderer(() -> MechanicalCondensentratorRenderer::new)
             .register();
 
+    public static final BlockEntityEntry<MechanicalElectrolyzerBlockEntity> MECHANICAL_ELECTROLYZER = REGISTRATE
+            .blockEntity("mechanical_electrolyzer", MechanicalElectrolyzerBlockEntity::new)
+            .validBlocks(CMBlocks.MECHANICAL_ELECTROLYZER)
+            .renderer(() -> MechanicalElectrolyzerRenderer::new)
+            .register();
+
     public static void registerCapabilities(RegisterCapabilitiesEvent event) {
+        MechanicalElectrolyzerBlockEntity.registerCapabilities(event, MECHANICAL_ELECTROLYZER.get());
         MechanicalCondensentratorBlockEntity.registerCapabilities(event, MECHANICAL_CONDENSENTRATOR.get());
         MechanicalWasherBlockEntity.registerCapabilities(event, MECHANICAL_WASHER.get());
         MechanicalOxidizerBlockEntity.registerCapabilities(event, MECHANICAL_OXIDIZER.get());

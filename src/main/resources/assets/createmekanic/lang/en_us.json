@@ -42,5 +42,8 @@
 
   "block.createmekanic.mechanical_condensentrator": "Mechanical Condensentrator",
   "createmekanic.recipe.condensentrating": "Mechanical Condensentrating",
-  "createmekanic.recipe.decondensentrating": "Mechanical Decondensentrating"
+  "createmekanic.recipe.decondensentrating": "Mechanical Decondensentrating",
+
+  "block.createmekanic.mechanical_electrolyzer": "Mechanical Electrolyzer",
+  "createmekanic.recipe.separating": "Mechanical Electrolytic Separation"
 }
