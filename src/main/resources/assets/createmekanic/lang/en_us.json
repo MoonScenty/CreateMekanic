@@ -48,5 +48,8 @@
   "createmekanic.recipe.separating": "Mechanical Electrolytic Separation",
 
   "block.createmekanic.nutritional_liquid_mixer": "Nutritional Liquid Mixer",
-  "createmekanic.recipe.nutritional_liquifying": "Nutritional Liquifying"
+  "createmekanic.recipe.nutritional_liquifying": "Nutritional Liquifying",
+
+  "block.createmekanic.mechanical_isotopic_centrifuge": "Mechanical Isotopic Centrifuge",
+  "createmekanic.recipe.centrifuging": "Mechanical Centrifuging"
 }

@@ -24,6 +24,7 @@ import me.moonscenty.createmekanic.content.injection.MechanicalInjectionChamberB
 import me.moonscenty.createmekanic.content.oxidizer.MechanicalOxidizerBlock;
 import me.moonscenty.createmekanic.content.electrolyzer.MechanicalElectrolyzerBlock;
 import me.moonscenty.createmekanic.content.nutrition.NutritionalLiquidMixerBlock;
+import me.moonscenty.createmekanic.content.centrifuge.MechanicalIsotopicCentrifugeBlock;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberBlock;
 import me.moonscenty.createmekanic.content.vibrator.PurificationVibratorBlock;
 import me.moonscenty.createmekanic.content.washer.MechanicalWasherBlock;
@@ -269,6 +270,21 @@ public class CMBlocks {
                     .sound(SoundType.NETHERITE_BLOCK))
             .transform(CMStress.setImpact(8.0))
             .item(AssemblyOperatorBlockItem::new)
+            .build()
+            .register());
+
+    /**
+     * Mekanism: Isotopic Centrifuge. Mechanical Dissolution Chamber의 몸체와 모델로, 테이블을 기울이는 대신 수직축으로
+     * 흔든다. 기체를 받아 기체를 낸다.
+     */
+    public static final BlockEntry<MechanicalIsotopicCentrifugeBlock> MECHANICAL_ISOTOPIC_CENTRIFUGE = register(REGISTRATE
+            .block("mechanical_isotopic_centrifuge", MechanicalIsotopicCentrifugeBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.COLOR_GRAY)
+                    .noOcclusion()
+                    .sound(SoundType.NETHERITE_BLOCK))
+            .transform(CMStress.setImpact(16.0))
+            .item()
             .build()
             .register());
 

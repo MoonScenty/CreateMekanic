@@ -48,5 +48,8 @@
   "createmekanic.recipe.separating": "기계식 전기 분해",
 
   "block.createmekanic.nutritional_liquid_mixer": "영양 액체 혼합기",
-  "createmekanic.recipe.nutritional_liquifying": "영양 액화"
+  "createmekanic.recipe.nutritional_liquifying": "영양 액화",
+
+  "block.createmekanic.mechanical_isotopic_centrifuge": "기계식 동위원소 원심분리기",
+  "createmekanic.recipe.centrifuging": "기계식 원심분리"
 }

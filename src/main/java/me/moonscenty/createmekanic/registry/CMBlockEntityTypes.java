@@ -25,6 +25,8 @@ import me.moonscenty.createmekanic.content.electrolyzer.MechanicalElectrolyzerBl
 import me.moonscenty.createmekanic.content.electrolyzer.MechanicalElectrolyzerRenderer;
 import me.moonscenty.createmekanic.content.nutrition.NutritionalLiquidMixerBlockEntity;
 import me.moonscenty.createmekanic.content.nutrition.NutritionalLiquidMixerRenderer;
+import me.moonscenty.createmekanic.content.centrifuge.MechanicalIsotopicCentrifugeBlockEntity;
+import me.moonscenty.createmekanic.content.centrifuge.MechanicalIsotopicCentrifugeRenderer;
 import me.moonscenty.createmekanic.content.oxidizer.MechanicalOxidizerRenderer;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberBlockEntity;
 import me.moonscenty.createmekanic.content.reaction.MechanicalReactionChamberRenderer;
@@ -139,7 +141,14 @@ public class CMBlockEntityTypes {
             .renderer(() -> NutritionalLiquidMixerRenderer::new)
             .register();
 
+    public static final BlockEntityEntry<MechanicalIsotopicCentrifugeBlockEntity> MECHANICAL_ISOTOPIC_CENTRIFUGE = REGISTRATE
+            .blockEntity("mechanical_isotopic_centrifuge", MechanicalIsotopicCentrifugeBlockEntity::new)
+            .validBlocks(CMBlocks.MECHANICAL_ISOTOPIC_CENTRIFUGE)
+            .renderer(() -> MechanicalIsotopicCentrifugeRenderer::new)
+            .register();
+
     public static void registerCapabilities(RegisterCapabilitiesEvent event) {
+        MechanicalIsotopicCentrifugeBlockEntity.registerCapabilities(event, MECHANICAL_ISOTOPIC_CENTRIFUGE.get());
         MechanicalElectrolyzerBlockEntity.registerCapabilities(event, MECHANICAL_ELECTROLYZER.get());
         MechanicalCondensentratorBlockEntity.registerCapabilities(event, MECHANICAL_CONDENSENTRATOR.get());
         MechanicalWasherBlockEntity.registerCapabilities(event, MECHANICAL_WASHER.get());

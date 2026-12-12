@@ -78,6 +78,9 @@ public class CMPartialModels {
     public static final PartialModel NUTRITIONAL_LIQUID_MIXER_POLE = block("nutritional_liquid_mixer/pole");
     public static final PartialModel NUTRITIONAL_LIQUID_MIXER_HEAD = block("nutritional_liquid_mixer/head");
 
+    /** Mechanical Isotopic Centrifuge의 흔들리는 테이블 - Dissolution Chamber의 것을 따로 복사했다. */
+    public static final PartialModel MECHANICAL_ISOTOPIC_CENTRIFUGE_HEAD = block("mechanical_isotopic_centrifuge/head");
+
     private static PartialModel block(String path) {
         return PartialModel.of(CreateMekanic.asResource("block/" + path));
     }

@@ -25,6 +25,7 @@ import me.moonscenty.createmekanic.compat.jei.category.ReactingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.OxidizingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.SeparatingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.NutritionalLiquifyingCategory;
+import me.moonscenty.createmekanic.compat.jei.category.CentrifugingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.PurifyingCategory;
 import me.moonscenty.createmekanic.compat.jei.category.RotaryCategory;
 import me.moonscenty.createmekanic.compat.jei.category.WashingCategory;
@@ -137,6 +138,10 @@ public class CreateMekanicJEI implements IModPlugin {
         categories.add(category("nutritional_liquifying", 177, 70, CMBlocks.NUTRITIONAL_LIQUID_MIXER.get(),
                 NutritionalLiquifyingCategory::new, NutritionalLiquifyingCategory::recipes,
                 CMBlocks.NUTRITIONAL_LIQUID_MIXER.get(), AllBlocks.BASIN.get()));
+
+        categories.add(category("centrifuging", 177, 103, CMBlocks.MECHANICAL_ISOTOPIC_CENTRIFUGE.get(),
+                CentrifugingCategory::new, recipesOf(MekanismRecipeType.CENTRIFUGING),
+                CMBlocks.MECHANICAL_ISOTOPIC_CENTRIFUGE.get(), AllBlocks.BASIN.get()));
 
         registration.addRecipeCategories(categories.toArray(IRecipeCategory[]::new));
     }

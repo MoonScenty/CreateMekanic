@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "createmekanic:block/mechanical_isotopic_centrifuge/block"
+    },
+    "axis=x": {
+      "model": "createmekanic:block/mechanical_isotopic_centrifuge/block",
+      "y": 90
+    }
+  }
+}
