@@ -1,27 +1,33 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "pattern": [
-    " T ",
-    "SFS",
-    "CCC"
-  ],
   "key": {
-    "T": {
-      "item": "create:electron_tube"
+    "#": {
+      "item": "mekanism:dynamic_tank"
     },
-    "S": {
-      "item": "create:shaft"
-    },
-    "F": {
-      "item": "create:fluid_tank"
+    "A": {
+      "tag": "mekanism:alloys/infused"
     },
     "C": {
-      "item": "create:copper_casing"
+      "tag": "c:circuits/basic"
+    },
+    "P": {
+      "item": "createmekanic:mechanical_enricher"
+    },
+    "S": {
+      "tag": "c:ingots/steel"
+    },
+    "T": {
+      "item": "mekanism:basic_chemical_tank"
     }
   },
+  "pattern": [
+    "SAS",
+    "CPC",
+    "T#T"
+  ],
   "result": {
-    "id": "createmekanic:mechanical_reaction_chamber",
-    "count": 1
+    "count": 1,
+    "id": "createmekanic:mechanical_reaction_chamber"
   }
 }

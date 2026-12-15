@@ -1,19 +1,27 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "pattern": [
-    " X ",
-    "CWC",
-    "BBB"
-  ],
   "key": {
-    "X": { "item": "minecraft:glass" },
-    "C": { "item": "create:cogwheel" },
-    "W": { "item": "mekanism:ingot_steel" },
-    "B": { "item": "create:copper_casing" }
+    "C": {
+      "tag": "c:circuits/ultimate"
+    },
+    "I": {
+      "tag": "c:ingots/refined_obsidian"
+    },
+    "T": {
+      "item": "mekanism:basic_chemical_tank"
+    },
+    "X": {
+      "item": "createmekanic:reinforced_steel_casing"
+    }
   },
+  "pattern": [
+    "ITI",
+    "CXC",
+    "ITI"
+  ],
   "result": {
-    "id": "createmekanic:mechanical_dissolution_chamber",
-    "count": 1
+    "count": 1,
+    "id": "createmekanic:mechanical_dissolution_chamber"
   }
 }

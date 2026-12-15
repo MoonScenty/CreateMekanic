@@ -1,19 +1,27 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "pattern": [
-    " S ",
-    "OPO",
-    "AAA"
-  ],
   "key": {
-    "S": { "item": "create:shaft" },
-    "O": { "tag": "c:ingots/osmium" },
-    "P": { "item": "create:mechanical_press" },
-    "A": { "item": "create:andesite_casing" }
+    "A": {
+      "tag": "mekanism:alloys/infused"
+    },
+    "B": {
+      "item": "minecraft:bucket"
+    },
+    "C": {
+      "tag": "c:circuits/advanced"
+    },
+    "X": {
+      "item": "createmekanic:reinforced_steel_casing"
+    }
   },
+  "pattern": [
+    "ACA",
+    "BXB",
+    "ACA"
+  ],
   "result": {
-    "id": "createmekanic:mechanical_compressor",
-    "count": 1
+    "count": 1,
+    "id": "createmekanic:mechanical_compressor"
   }
 }

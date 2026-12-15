@@ -1,19 +1,30 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "pattern": [
-    " X ",
-    "CWC",
-    "BBB"
-  ],
   "key": {
-    "X": { "item": "mekanism:ingot_steel" },
-    "C": { "item": "create:cogwheel" },
-    "W": { "item": "create:whisk" },
-    "B": { "item": "create:copper_casing" }
+    "#": {
+      "item": "mekanism:electrolytic_core"
+    },
+    "A": {
+      "tag": "mekanism:alloys/infused"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "L": {
+      "item": "create:andesite_alloy"
+    }
   },
+  "pattern": [
+    "IRI",
+    "A#A",
+    "LRL"
+  ],
   "result": {
-    "id": "createmekanic:mechanical_electrolyzer",
-    "count": 1
+    "count": 1,
+    "id": "createmekanic:mechanical_electrolyzer"
   }
 }

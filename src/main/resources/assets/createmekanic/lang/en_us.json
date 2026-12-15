@@ -66,5 +66,7 @@
   "createmekanic.recipe.mechanical_crushing": "Mechanical Crushing",
 
   "block.createmekanic.mechanical_sawmill": "Mechanical Sawmill",
-  "createmekanic.recipe.mechanical_sawing": "Mechanical Sawing"
+  "createmekanic.recipe.mechanical_sawing": "Mechanical Sawing",
+
+  "block.createmekanic.reinforced_steel_casing": "Reinforced Steel Casing"
 }

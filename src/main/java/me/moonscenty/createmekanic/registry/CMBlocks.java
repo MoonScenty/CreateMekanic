@@ -3,7 +3,9 @@ package me.moonscenty.createmekanic.registry;
 import java.util.ArrayList;
 import java.util.List;
 
+import com.simibubi.create.content.decoration.encasing.CasingBlock;
 import com.simibubi.create.content.processing.AssemblyOperatorBlockItem;
+import com.simibubi.create.foundation.data.BuilderTransformers;
 import com.simibubi.create.foundation.data.CreateRegistrate;
 import com.simibubi.create.foundation.data.SharedProperties;
 import com.tterrag.registrate.util.entry.BlockEntry;
@@ -48,6 +50,16 @@ public class CMBlocks {
 
     /** 크리에이티브 탭 순서대로 모은 전체 목록. */
     public static final List<BlockEntry<?>> ALL = new ArrayList<>();
+
+    /**
+     * Steel Casing의 테두리와 보강재에 나무를 댄 케이싱. Create Andesite Casing처럼 껍질 벗긴 나무에 Steel Casing을
+     * 대어 만들고, 붙여 놓으면 테두리가 이어진다.
+     */
+    public static final BlockEntry<CasingBlock> REINFORCED_STEEL_CASING = register(REGISTRATE
+            .block("reinforced_steel_casing", CasingBlock::new)
+            .properties(p -> p.mapColor(MapColor.PODZOL))
+            .transform(BuilderTransformers.casing(() -> CMSpriteShifts.REINFORCED_STEEL_CASING))
+            .register());
 
     /** Mekanism: Enrichment Chamber. 프레스 방식으로 아래의 Depot·벨트·바닥 아이템을 가공한다. */
     public static final BlockEntry<MechanicalEnricherBlock> MECHANICAL_ENRICHER = register(REGISTRATE

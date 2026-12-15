@@ -1,19 +1,27 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "pattern": [
-    " X ",
-    "CWC",
-    "BBB"
-  ],
   "key": {
-    "X": { "item": "minecraft:bowl" },
-    "C": { "item": "create:cogwheel" },
-    "W": { "item": "create:whisk" },
-    "B": { "item": "create:copper_casing" }
+    "#": {
+      "item": "minecraft:bowl"
+    },
+    "C": {
+      "tag": "c:circuits/basic"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "X": {
+      "item": "createmekanic:reinforced_steel_casing"
+    }
   },
+  "pattern": [
+    "RCR",
+    "#X#",
+    "RCR"
+  ],
   "result": {
-    "id": "createmekanic:nutritional_liquid_mixer",
-    "count": 1
+    "count": 1,
+    "id": "createmekanic:nutritional_liquid_mixer"
   }
 }

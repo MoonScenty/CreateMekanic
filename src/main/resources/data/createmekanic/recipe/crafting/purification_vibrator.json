@@ -1,19 +1,27 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "pattern": [
-    " X ",
-    "CWC",
-    "BBB"
-  ],
   "key": {
-    "X": { "item": "minecraft:glass" },
-    "C": { "item": "create:cogwheel" },
-    "W": { "item": "create:whisk" },
-    "B": { "item": "create:copper_casing" }
+    "A": {
+      "tag": "mekanism:alloys/infused"
+    },
+    "C": {
+      "tag": "c:circuits/advanced"
+    },
+    "O": {
+      "tag": "c:ingots/osmium"
+    },
+    "P": {
+      "item": "createmekanic:mechanical_enricher"
+    }
   },
+  "pattern": [
+    "ACA",
+    "OPO",
+    "ACA"
+  ],
   "result": {
-    "id": "createmekanic:purification_vibrator",
-    "count": 1
+    "count": 1,
+    "id": "createmekanic:purification_vibrator"
   }
 }

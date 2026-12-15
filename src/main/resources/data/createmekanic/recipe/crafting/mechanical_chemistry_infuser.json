@@ -1,19 +1,27 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "pattern": [
-    " X ",
-    "CWC",
-    "BBB"
-  ],
   "key": {
-    "X": { "item": "create:precision_mechanism" },
-    "C": { "item": "create:cogwheel" },
-    "W": { "item": "create:whisk" },
-    "B": { "item": "create:brass_casing" }
+    "A": {
+      "tag": "mekanism:alloys/infused"
+    },
+    "C": {
+      "tag": "c:circuits/basic"
+    },
+    "T": {
+      "item": "mekanism:basic_chemical_tank"
+    },
+    "X": {
+      "item": "createmekanic:reinforced_steel_casing"
+    }
   },
+  "pattern": [
+    "ACA",
+    "TXT",
+    "ACA"
+  ],
   "result": {
-    "id": "createmekanic:mechanical_chemistry_infuser",
-    "count": 1
+    "count": 1,
+    "id": "createmekanic:mechanical_chemistry_infuser"
   }
 }

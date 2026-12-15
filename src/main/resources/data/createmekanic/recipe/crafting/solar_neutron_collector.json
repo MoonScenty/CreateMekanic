@@ -1,19 +1,30 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "pattern": [
-    " D ",
-    "TBT",
-    "CCC"
-  ],
   "key": {
-    "D": { "item": "minecraft:daylight_detector" },
-    "T": { "item": "mekanism:basic_chemical_tank" },
-    "B": { "item": "create:basin" },
-    "C": { "item": "create:copper_casing" }
+    "#": {
+      "item": "mekanism:hdpe_sheet"
+    },
+    "A": {
+      "tag": "mekanism:alloys/reinforced"
+    },
+    "C": {
+      "tag": "c:circuits/elite"
+    },
+    "I": {
+      "tag": "c:ingots/bronze"
+    },
+    "X": {
+      "item": "createmekanic:reinforced_steel_casing"
+    }
   },
+  "pattern": [
+    "A#A",
+    "CXC",
+    "III"
+  ],
   "result": {
-    "id": "createmekanic:solar_neutron_collector",
-    "count": 1
+    "count": 1,
+    "id": "createmekanic:solar_neutron_collector"
   }
 }

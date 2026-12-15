@@ -1,27 +1,30 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "pattern": [
-    " X ",
-    "CWC",
-    "BBB"
-  ],
   "key": {
-    "X": {
-      "item": "create:fluid_tank"
+    "#": {
+      "item": "mekanism:basic_fluid_tank"
     },
     "C": {
-      "item": "create:cogwheel"
+      "item": "create:precision_mechanism"
     },
-    "W": {
-      "item": "create:mechanical_pump"
+    "E": {
+      "item": "mekanism:energy_tablet"
     },
-    "B": {
-      "item": "create:copper_casing"
+    "G": {
+      "tag": "c:glass_blocks/cheap"
+    },
+    "T": {
+      "item": "mekanism:basic_chemical_tank"
     }
   },
+  "pattern": [
+    "GCG",
+    "TE#",
+    "GCG"
+  ],
   "result": {
-    "id": "createmekanic:mechanical_condensentrator",
-    "count": 1
+    "count": 1,
+    "id": "createmekanic:mechanical_condensentrator"
   }
 }

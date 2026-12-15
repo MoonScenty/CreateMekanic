@@ -1,19 +1,30 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "pattern": [
-    " X ",
-    "CWC",
-    "BBB"
-  ],
   "key": {
-    "X": { "item": "minecraft:bucket" },
-    "C": { "item": "create:cogwheel" },
-    "W": { "item": "create:whisk" },
-    "B": { "item": "create:copper_casing" }
+    "B": {
+      "item": "mekanism:basic_fluid_tank"
+    },
+    "C": {
+      "tag": "c:circuits/ultimate"
+    },
+    "I": {
+      "tag": "c:ingots/refined_obsidian"
+    },
+    "T": {
+      "item": "mekanism:basic_chemical_tank"
+    },
+    "X": {
+      "item": "createmekanic:reinforced_steel_casing"
+    }
   },
+  "pattern": [
+    "IBI",
+    "CXC",
+    "ITI"
+  ],
   "result": {
-    "id": "createmekanic:mechanical_washer",
-    "count": 1
+    "count": 1,
+    "id": "createmekanic:mechanical_washer"
   }
 }

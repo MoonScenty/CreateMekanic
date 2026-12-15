@@ -2,17 +2,23 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "M": {
-      "item": "create:millstone"
+    "B": {
+      "tag": "c:buckets/lava"
     },
-    "O": {
-      "tag": "c:ingots/osmium"
+    "C": {
+      "tag": "c:circuits/basic"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "X": {
+      "item": "createmekanic:reinforced_steel_casing"
     }
   },
   "pattern": [
-    " O ",
-    "OMO",
-    " O "
+    "RCR",
+    "BXB",
+    "RCR"
   ],
   "result": {
     "count": 1,

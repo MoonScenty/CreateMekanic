@@ -22,6 +22,7 @@
     "createmekanic:solar_neutron_collector",
     "createmekanic:solar_neutron_collector_panel",
     "createmekanic:mechanical_crusher",
-    "createmekanic:mechanical_sawmill"
+    "createmekanic:mechanical_sawmill",
+    "createmekanic:reinforced_steel_casing"
   ]
 }

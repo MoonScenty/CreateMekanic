@@ -1,19 +1,30 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "pattern": [
-    " X ",
-    "CWC",
-    "BBB"
-  ],
   "key": {
-    "X": { "item": "minecraft:blaze_powder" },
-    "C": { "item": "create:cogwheel" },
-    "W": { "item": "create:whisk" },
-    "B": { "item": "create:copper_casing" }
+    "#": {
+      "item": "mekanism:dynamic_tank"
+    },
+    "A": {
+      "tag": "mekanism:alloys/infused"
+    },
+    "C": {
+      "item": "create:precision_mechanism"
+    },
+    "P": {
+      "tag": "mekanism:personal_storage"
+    },
+    "T": {
+      "item": "mekanism:basic_chemical_tank"
+    }
   },
+  "pattern": [
+    "ACA",
+    "P#T",
+    "ACA"
+  ],
   "result": {
-    "id": "createmekanic:mechanical_oxidizer",
-    "count": 1
+    "count": 1,
+    "id": "createmekanic:mechanical_oxidizer"
   }
 }
