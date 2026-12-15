@@ -15,8 +15,9 @@ Minecraft 1.21.1 · NeoForge 21.1.268 ·
   처리하는 레시피는 Mekanism 것을 그대로 씁니다.
 - **전력(FE)을 쓰지 않습니다.** Mekanism 기계의 전력 소모는 Create의 응력(SU)으로, 속도 업그레이드는 RPM으로
   바뀌었습니다.
-- **새 레시피·아이템·화학물질이 없습니다.** 이 모드가 등록하는 것은 기계 블록뿐입니다. 재료와 화학물질은 모두
-  `mekanism:` 것을 쓰므로, 데이터팩이나 다른 모드가 Mekanism 레시피를 바꾸면 이 모드 기계에도 그대로 적용됩니다.
+- **새 가공 레시피·화학물질이 없습니다.** 이 모드가 등록하는 것은 기계 블록과 Reinforced Steel Casing뿐입니다.
+  재료와 화학물질은 모두 `mekanism:` 것을 쓰므로, 데이터팩이나 다른 모드가 Mekanism 레시피를 바꾸면 이 모드
+  기계에도 그대로 적용됩니다.
 - **커스텀 GUI가 없습니다.** 아이템·유체·기체는 모두 Basin, Depot, 벨트, Funnel, 파이프로 주고받습니다.
 - **JEI 지원.** 기계마다 Create 스타일의 레시피 화면이 있고, Mekanism 레시피로 채워집니다.
 
@@ -56,6 +57,51 @@ Minecraft 1.21.1 · NeoForge 21.1.268 ·
   10개 등)은 그만큼 모이면 처리합니다. 4배 광석 처리의 Clump → Dirty Dust도 여기서 합니다.
 - **Mechanical Sawmill**: Create 톱과 달리 나무를 베지 않습니다. 부산물(톱밥 등)은 Mekanism 레시피의 확률대로
   나옵니다. 한 번에 여러 개를 먹는 레시피(횃불 4개 등)는 같은 아이템을 그만큼 모은 뒤 시작합니다.
+
+---
+
+## Reinforced Steel Casing
+
+Steel Casing의 테두리와 X자 보강재에 나무를 댄 케이싱입니다. 대부분의 기계 제작법에서 Mekanism Steel Casing
+대신 들어갑니다.
+
+- **만드는 법:** Create Andesite Casing과 같습니다. 설치한 껍질 벗긴 원목이나 껍질 벗긴 나무 블록에 Mekanism
+  Steel Casing을 들고 우클릭합니다.
+- Create 케이싱처럼 여러 개를 붙여 놓으면 테두리가 이어집니다.
+- 도끼와 곡괭이로 캘 수 있고, Create가 케이싱(`create:casing` 태그)으로 인식합니다.
+
+---
+
+## 제작법
+
+기계 제작법은 대응하는 Mekanism 기계의 제작법을 바탕으로, 일부 재료를 Create 쪽 재료로 바꾼 것입니다. 칸 배치는
+Mekanism 원본과 같고, 아래 표의 재료만 다릅니다. 모든 제작법이 원본과 한 칸 이상 다르므로 Mekanism 기계와
+제작법이 겹치지 않습니다.
+
+| 기계 | Mekanism 원본에서 바뀐 재료 |
+|---|---|
+| Mechanical Enricher | Steel Casing → Reinforced Steel Casing |
+| Mechanical Compressor | Steel Casing → Reinforced Steel Casing |
+| Mechanical Combiner | Steel Casing → Reinforced Steel Casing |
+| Mechanical Metallurgic Infuser | 가운데 오스뮴 → Andesite Alloy |
+| Purification Vibrator | Enrichment Chamber → Mechanical Enricher |
+| Mechanical Injection Chamber | Purification Chamber → Purification Vibrator |
+| Mechanical Reaction Chamber | Enrichment Chamber → Mechanical Enricher |
+| Mechanical Crystallizer | Steel Casing → Reinforced Steel Casing |
+| Mechanical Dissolution Chamber | Steel Casing → Reinforced Steel Casing |
+| Mechanical Chemistry Infuser | Steel Casing → Reinforced Steel Casing |
+| Mechanical Oxidizer | Basic 회로 2개 → Precision Mechanism |
+| Mechanical Washer | Steel Casing → Reinforced Steel Casing |
+| Mechanical Condensentrator | Basic 회로 2개 → Precision Mechanism |
+| Mechanical Electrolyzer | 아랫줄 철 2개 → Andesite Alloy |
+| Nutritional Liquid Mixer | Steel Casing → Reinforced Steel Casing |
+| Mechanical Isotopic Centrifuge | 아랫줄 가운데 납 → Andesite Alloy |
+| Solar Neutron Collector | Steel Casing → Reinforced Steel Casing |
+| Mechanical Crusher | Steel Casing → Reinforced Steel Casing |
+| Mechanical Sawmill | Steel Casing → Reinforced Steel Casing |
+
+Mekanism 원본처럼 Mechanical Enricher → Purification Vibrator → Mechanical Injection Chamber 순서로, 앞 단계
+기계를 재료로 넣어 다음 기계를 만듭니다. Mechanical Reaction Chamber에도 Mechanical Enricher가 들어갑니다.
 
 ---
 
