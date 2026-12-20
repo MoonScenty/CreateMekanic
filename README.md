@@ -2,8 +2,8 @@
 
 **Mekanism의 단일 블록 처리 기계를 Create의 회전력으로 다시 만든 애드온.**
 
-Minecraft 1.21.1 · NeoForge 21.1.268 ·
-[Create](https://github.com/Creators-of-Create/Create) 6.0.11 이상 ·
+Minecraft 1.21.1 · NeoForge 21.1.219 이상 ·
+[Create](https://github.com/Creators-of-Create/Create) 6.0.10 이상 ·
 [Mekanism](https://github.com/mekanism/Mekanism) 10.7.19 이상 필요 ·
 [JEI](https://github.com/mezz/JustEnoughItems) 선택
 
