@@ -13,7 +13,7 @@
 		"6": "createmekanic:block/solar_neutron_collector/solar_panel_top",
 		"12": "create:block/basin",
 		"particle": "createmekanic:block/solar_neutron_collector/solar_panel",
-		"all": "createmekanic:block/solar_neutron_collector/andesite_casing"
+		"all": "create:block/andesite_casing"
 	},
 	"elements": [
 		{

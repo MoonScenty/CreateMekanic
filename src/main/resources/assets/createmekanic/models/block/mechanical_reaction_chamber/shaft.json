@@ -4,8 +4,8 @@
 	"parent": "block/block",
 	"textures": {
 		"10": "createmekanic:block/mechanical_reaction_chamber/axis",
-		"11": "createmekanic:block/mechanical_reaction_chamber/axis_top",
-		"particle": "createmekanic:block/mechanical_reaction_chamber/industrial_iron_block"
+		"11": "create:block/axis_top",
+		"particle": "create:block/industrial_iron_block"
 	},
 	"elements": [
 		{

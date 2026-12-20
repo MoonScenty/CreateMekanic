@@ -2,7 +2,7 @@
   "render_type": "minecraft:cutout",
   "credit": "Made with Blockbench",
   "textures": {
-    "0": "createmekanic:block/mechanical_oxidizer/millstone",
+    "0": "create:block/millstone",
     "1": "createmekanic:block/mechanical_oxidizer/pipes",
     "2": "createmekanic:block/mechanical_oxidizer/pump",
     "3": "createmekanic:block/mechanical_oxidizer/frame1",
@@ -10,7 +10,7 @@
     "5": "createmekanic:block/mechanical_oxidizer/frame2",
     "6": "createmekanic:block/mechanical_oxidizer/head",
     "7": "createmekanic:block/mechanical_oxidizer/basin",
-    "particle": "createmekanic:block/mechanical_oxidizer/millstone"
+    "particle": "create:block/millstone"
   },
   "elements": [
     {

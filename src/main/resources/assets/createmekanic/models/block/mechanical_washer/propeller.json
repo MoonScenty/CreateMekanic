@@ -4,9 +4,9 @@
 	"parent": "block/block",
 	"render_type": "minecraft:cutout_mipped",
 	"textures": {
-		"6": "createmekanic:block/mechanical_washer/axis_top",
-		"axis_top": "createmekanic:block/mechanical_washer/axis",
-		"fan_blades": "createmekanic:block/mechanical_washer/fan_blades",
+		"6": "create:block/axis_top",
+		"axis_top": "create:block/axis",
+		"fan_blades": "create:block/fan_blades",
 		"particle": "createmekanic:block/mechanical_washer/fan_side"
 	},
 	"elements": [

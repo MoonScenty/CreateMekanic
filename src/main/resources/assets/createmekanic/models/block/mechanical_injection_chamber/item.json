@@ -2,15 +2,15 @@
   "render_type": "minecraft:cutout",
   "credit": "Made with Blockbench",
   "textures": {
-    "0": "createmekanic:block/mechanical_injection_chamber/millstone",
+    "0": "create:block/millstone",
     "1": "createmekanic:block/mechanical_injection_chamber/pipes",
     "2": "createmekanic:block/mechanical_injection_chamber/pump",
     "3": "createmekanic:block/mechanical_injection_chamber/frame1",
     "4": "createmekanic:block/mechanical_injection_chamber/base",
     "5": "createmekanic:block/mechanical_injection_chamber/frame2",
     "6": "createmekanic:block/mechanical_injection_chamber/head",
-    "7": "createmekanic:block/mechanical_injection_chamber/basin",
-    "particle": "createmekanic:block/mechanical_injection_chamber/millstone"
+    "7": "create:block/basin",
+    "particle": "create:block/millstone"
   },
   "elements": [
     {

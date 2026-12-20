@@ -5,13 +5,13 @@
 	"render_type": "minecraft:cutout",
 	"textures": {
 		"2": "createmekanic:block/mechanical_dissolution_chamber/encased_chain_drive",
-		"3": "createmekanic:block/mechanical_dissolution_chamber/axis",
-		"4": "createmekanic:block/mechanical_dissolution_chamber/axis_top",
+		"3": "create:block/axis",
+		"4": "create:block/axis_top",
 		"6": "createmekanic:block/mechanical_dissolution_chamber/base",
-		"9": "createmekanic:block/mechanical_dissolution_chamber/gearbox",
-		"10": "createmekanic:block/mechanical_dissolution_chamber/cover",
+		"9": "create:block/gearbox",
+		"10": "create:block/industrial_iron_block",
 		"12": "createmekanic:block/mechanical_dissolution_chamber/bronze_border",
-		"particle": "createmekanic:block/mechanical_dissolution_chamber/cover"
+		"particle": "create:block/industrial_iron_block"
 	},
 	"elements": [
 		{

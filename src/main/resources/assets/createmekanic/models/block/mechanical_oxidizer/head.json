@@ -5,7 +5,7 @@
     "1": "createmekanic:block/mechanical_oxidizer/pipes",
     "6": "createmekanic:block/mechanical_oxidizer/head",
     "7": "createmekanic:block/mechanical_oxidizer/basin",
-    "particle": "createmekanic:block/mechanical_oxidizer/millstone"
+    "particle": "create:block/millstone"
   },
   "elements": [
     {

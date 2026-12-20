@@ -5,7 +5,7 @@
     "1": "createmekanic:block/mechanical_crystallizer/pipes",
     "6": "createmekanic:block/mechanical_crystallizer/head",
     "7": "createmekanic:block/mechanical_crystallizer/basin",
-    "particle": "createmekanic:block/mechanical_crystallizer/millstone"
+    "particle": "create:block/millstone"
   },
   "elements": [
     {

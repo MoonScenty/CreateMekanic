@@ -5,8 +5,8 @@
 	"render_type": "minecraft:cutout",
 	"textures": {
 		"6": "createmekanic:block/purification_vibrator/base",
-		"9": "createmekanic:block/purification_vibrator/gearbox",
-		"particle": "createmekanic:block/purification_vibrator/cover"
+		"9": "create:block/gearbox",
+		"particle": "create:block/industrial_iron_block"
 	},
 	"elements": [
 		{

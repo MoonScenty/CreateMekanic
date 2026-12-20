@@ -5,8 +5,8 @@
 	"ambientocclusion": false,
 	"render_type": "minecraft:cutout_mipped",
 	"textures": {
-		"1": "createmekanic:block/mechanical_chemistry_infuser/industrial_iron_block",
-		"6": "createmekanic:block/mechanical_chemistry_infuser/axis_top",
+		"1": "create:block/industrial_iron_block",
+		"6": "create:block/axis_top",
 		"particle": "createmekanic:block/closed_basin/basin"
 	},
 	"elements": [

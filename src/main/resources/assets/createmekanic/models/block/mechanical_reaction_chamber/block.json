@@ -5,14 +5,14 @@
 	"render_type": "minecraft:cutout_mipped",
 	"ambientocclusion": false,
 	"textures": {
-		"1": "createmekanic:block/mechanical_reaction_chamber/basin",
-		"2": "createmekanic:block/mechanical_reaction_chamber/basin_canal",
+		"1": "create:block/basin",
+		"2": "create:block/basin_canal",
 		"5": "createmekanic:block/mechanical_reaction_chamber/vent_panel",
-		"6": "createmekanic:block/mechanical_reaction_chamber/andesite_block",
+		"6": "create:block/andesite_block",
 		"7": "createmekanic:block/mechanical_reaction_chamber/gray_block",
 		"8": "createmekanic:block/mechanical_reaction_chamber/bars",
 		"9": "createmekanic:block/mechanical_reaction_chamber/shaft_panel",
-		"particle": "createmekanic:block/mechanical_reaction_chamber/industrial_iron_block"
+		"particle": "create:block/industrial_iron_block"
 	},
 	"elements": [
 		{

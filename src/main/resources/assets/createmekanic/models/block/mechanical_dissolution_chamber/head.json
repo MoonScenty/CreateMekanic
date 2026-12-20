@@ -7,8 +7,8 @@
 		"2": "createmekanic:block/mechanical_dissolution_chamber/encased_chain_drive",
 		"6": "createmekanic:block/mechanical_dissolution_chamber/base",
 		"8": "createmekanic:block/mechanical_dissolution_chamber/bronze_border",
-		"10": "createmekanic:block/mechanical_dissolution_chamber/cover",
-		"particle": "createmekanic:block/mechanical_dissolution_chamber/cover"
+		"10": "create:block/industrial_iron_block",
+		"particle": "create:block/industrial_iron_block"
 	},
 	"elements": [
 		{

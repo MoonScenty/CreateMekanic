@@ -5,8 +5,8 @@
 	"render_type": "minecraft:cutout",
 	"textures": {
 		"6": "createmekanic:block/mechanical_condensentrator/base",
-		"9": "createmekanic:block/mechanical_condensentrator/gearbox",
-		"particle": "createmekanic:block/mechanical_condensentrator/cover"
+		"9": "create:block/gearbox",
+		"particle": "create:block/industrial_iron_block"
 	},
 	"elements": [
 		{

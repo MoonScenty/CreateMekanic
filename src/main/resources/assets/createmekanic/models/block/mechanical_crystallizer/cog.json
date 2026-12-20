@@ -7,7 +7,7 @@
     32
   ],
   "textures": {
-    "5": "createmekanic:block/mechanical_crystallizer/millstone"
+    "5": "create:block/millstone"
   },
   "elements": [
     {

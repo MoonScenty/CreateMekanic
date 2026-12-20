@@ -6,7 +6,7 @@
 	"textures": {
 		"4": "createmekanic:block/mechanical_electrolyzer/side1",
 		"5": "createmekanic:block/mechanical_electrolyzer/side2",
-		"11": "createmekanic:block/mechanical_electrolyzer/top",
+		"11": "create:block/mechanical_press_top",
 		"particle": "createmekanic:block/mechanical_electrolyzer/side1"
 	},
 	"elements": [

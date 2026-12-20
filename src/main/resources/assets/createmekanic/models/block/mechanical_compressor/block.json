@@ -5,14 +5,14 @@
 	"parent": "block/block",
 	"render_type": "minecraft:cutout_mipped",
 	"textures": {
-	 "0": "createmekanic:block/mechanical_compressor/gearbox",
-	 "1": "createmekanic:block/mechanical_compressor/casing",
+	 "0": "create:block/gearbox",
+	 "1": "create:block/andesite_casing",
 	 "4": "createmekanic:block/mechanical_compressor/casing2",
 	 "5": "createmekanic:block/mechanical_compressor/casing3",
 	 "6": "createmekanic:block/mechanical_compressor/top",
 	 "7": "createmekanic:block/mechanical_compressor/steel",
 	 "8": "createmekanic:block/mechanical_compressor/bars",
-	 "particle": "createmekanic:block/mechanical_compressor/gearbox"
+	 "particle": "create:block/gearbox"
 	},
 	"elements": [
 	 {

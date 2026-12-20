@@ -5,7 +5,7 @@
   "ambientocclusion": false,
   "render_type": "minecraft:cutout",
   "textures": {
-    "66": "createmekanic:block/mechanical_combiner/cover"
+    "66": "create:block/industrial_iron_block"
   },
   "elements": [
     {

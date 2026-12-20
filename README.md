@@ -132,4 +132,5 @@ Mekanism 원본처럼 Mechanical Enricher → Purification Vibrator → Mechanic
 
 ## 라이선스
 
-[MIT](LICENSE). Create에서 가져와 고친 코드의 고지는 [LICENSE-THIRD-PARTY.md](LICENSE-THIRD-PARTY.md)에 있습니다.
+[MIT](LICENSE). 다른 모드에서 가져온 코드와 리소스의 고지는
+[LICENSE-THIRD-PARTY.md](LICENSE-THIRD-PARTY.md)에 있습니다.

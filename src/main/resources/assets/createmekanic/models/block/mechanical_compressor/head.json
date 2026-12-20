@@ -6,7 +6,7 @@
 	"render_type": "minecraft:cutout_mipped",
 	"textures": {
 	 "7": "createmekanic:block/mechanical_compressor/steel",
-	 "particle": "createmekanic:block/mechanical_compressor/gearbox"
+	 "particle": "create:block/gearbox"
 	},
 	"elements": [
 	 {

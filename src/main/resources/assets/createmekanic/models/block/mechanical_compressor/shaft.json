@@ -5,8 +5,8 @@
 	"parent": "block/block",
 	"render_type": "minecraft:cutout_mipped",
 	"textures": {
-	 "3": "createmekanic:block/mechanical_compressor/axis_top",
-	 "particle": "createmekanic:block/mechanical_compressor/gearbox"
+	 "3": "create:block/axis_top",
+	 "particle": "create:block/gearbox"
 	},
 	"elements": [
 	 {
