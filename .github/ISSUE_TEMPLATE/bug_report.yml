@@ -1,0 +1,113 @@
+name: 버그 리포트
+description: 크래시, 오작동, 잘못된 표시 등을 알려 주세요.
+title: "[버그] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        제보해 주셔서 감사합니다. 최신 버전에서도 같은 문제가 생기는지, 이미 올라온 이슈가 있는지 먼저 확인해 주세요.
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 문제 종류
+      options:
+        - 크래시 또는 실행 불가
+        - 기계 작동
+        - 레시피 또는 JEI
+        - 모델, 텍스처, 애니메이션
+        - 번역
+        - 기타
+    validations:
+      required: true
+
+  - type: input
+    id: block
+    attributes:
+      label: 관련 기계 또는 블록
+      placeholder: "예: Mechanical Enricher"
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 어떤 문제인가요?
+      description: 실제로 일어난 일과 원래 기대한 동작을 함께 적어 주세요. 스크린샷이나 영상을 끌어다 놓아도 됩니다.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 재현 방법
+      placeholder: |
+        1. Mechanical Enricher 아래에 Depot을 놓습니다.
+        2. 회전력을 연결합니다.
+        3. ...
+    validations:
+      required: true
+
+  - type: input
+    id: mod_version
+    attributes:
+      label: Create Mekanic 버전
+      placeholder: "예: 1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: neoforge_version
+    attributes:
+      label: NeoForge 버전
+      placeholder: "예: 21.1.268"
+    validations:
+      required: true
+
+  - type: input
+    id: create_version
+    attributes:
+      label: Create 버전
+      placeholder: "예: 6.0.11"
+    validations:
+      required: true
+
+  - type: input
+    id: mekanism_version
+    attributes:
+      label: Mekanism 버전
+      placeholder: "예: 10.7.19"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: 플레이 환경
+      options:
+        - 싱글플레이
+        - 멀티플레이 (전용 서버)
+        - 멀티플레이 (LAN)
+    validations:
+      required: true
+
+  - type: textarea
+    id: other_mods
+    attributes:
+      label: 함께 사용한 모드
+      description: 모드팩이라면 이름과 버전을 적어 주세요. Create, Mekanism만 넣어도 문제가 생기는지 알려 주시면 큰 도움이 됩니다.
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 로그 또는 크래시 리포트
+      description: |
+        크래시라면 `crash-reports` 폴더의 파일을, 그 밖에는 `logs/latest.log`를 끌어다 놓거나 링크를 붙여 주세요.
+        로그에 사용자 이름이나 서버 주소 같은 개인정보가 있을 수 있으니 올리기 전에 확인해 주세요.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 확인
+      options:
+        - label: 같은 내용의 이슈가 없는지 검색했습니다.
+          required: true

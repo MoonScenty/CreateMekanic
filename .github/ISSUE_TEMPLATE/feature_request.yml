@@ -1,0 +1,48 @@
+name: 기능 제안
+description: 새 기능이나 개선 아이디어를 제안해 주세요.
+title: "[제안] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 제안 종류
+      options:
+        - 새 기계 또는 블록
+        - 기존 기계 개선
+        - 레시피 또는 밸런스
+        - JEI 또는 화면 표시
+        - 다른 모드와의 호환
+        - 기타
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 어떤 기능을 원하시나요?
+      description: 어떻게 작동하면 좋을지 구체적으로 적어 주세요. Mekanism이나 Create에서 대응하는 기계가 있다면 함께 알려 주세요.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: 왜 필요한가요?
+      description: 지금 불편한 점이나 이 기능이 도움이 되는 상황을 적어 주세요.
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: 다른 방법이나 참고 자료
+      description: 생각해 본 다른 방법, 스크린샷, 참고한 모드가 있으면 적어 주세요.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 확인
+      options:
+        - label: 같은 내용의 이슈가 없는지 검색했습니다.
+          required: true
