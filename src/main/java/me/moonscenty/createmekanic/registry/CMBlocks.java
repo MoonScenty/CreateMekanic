@@ -12,6 +12,7 @@ import com.tterrag.registrate.util.entry.BlockEntry;
 
 import me.moonscenty.createmekanic.CreateMekanic;
 import me.moonscenty.createmekanic.config.CMStress;
+import me.moonscenty.createmekanic.content.chargepad.MechanicalChargepadBlock;
 import me.moonscenty.createmekanic.content.chemistry.MechanicalChemistryInfuserBlock;
 import me.moonscenty.createmekanic.content.chemistry.MechanicalChemistryInfuserSideBlock;
 import me.moonscenty.createmekanic.content.crystallizer.MechanicalCrystallizerBlock;
@@ -352,6 +353,20 @@ public class CMBlocks {
             .properties(p -> p.mapColor(MapColor.PODZOL))
             .addLayer(() -> RenderType::cutoutMipped)
             .transform(CMStress.setImpact(4.0))
+            .item()
+            .build()
+            .register());
+
+    /**
+     * Mekanism: Chargepad. 아래에서 축으로 돌리면 위에 올라선 플레이어와 Robit 같은 개체를 충전한다. 충전 속도는
+     * 회전 속도에 비례한다. 이름은 Mekanism 원본과 겹치지 않게 바꿨다.
+     */
+    public static final BlockEntry<MechanicalChargepadBlock> MECHANICAL_CHARGEPAD = register(REGISTRATE
+            .block("mechanical_chargepad", MechanicalChargepadBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.METAL).noOcclusion())
+            .addLayer(() -> RenderType::cutoutMipped)
+            .transform(CMStress.setImpact(8.0))
             .item()
             .build()
             .register());

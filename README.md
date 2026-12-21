@@ -46,6 +46,7 @@ Minecraft 1.21.1 · NeoForge 21.1.219 이상 ·
 | Solar Neutron Collector | Solar Neutron Activator | 두 칸 높이. **축 없이 햇빛만으로** 작동 | 없음 |
 | Mechanical Crusher | Crusher | Create Millstone을 옮긴 것 | 4 |
 | Mechanical Sawmill | Precision Sawmill | Create Mechanical Saw를 옮긴 것. 항상 위를 보고 가공만 함 | 4 |
+| Mechanical Chargepad | Chargepad | 낮은 발판. 위에 올라선 플레이어와 Robit을 충전 | 8 |
 
 이름이 Mekanism 블록과 겹치는 기계는 `Mechanical`을 붙이거나 이름을 바꿨습니다.
 
@@ -57,6 +58,10 @@ Minecraft 1.21.1 · NeoForge 21.1.219 이상 ·
   10개 등)은 그만큼 모이면 처리합니다. 4배 광석 처리의 Clump → Dirty Dust도 여기서 합니다.
 - **Mechanical Sawmill**: Create 톱과 달리 나무를 베지 않습니다. 부산물(톱밥 등)은 Mekanism 레시피의 확률대로
   나옵니다. 한 번에 여러 개를 먹는 레시피(횃불 4개 등)는 같은 아이템을 그만큼 모은 뒤 시작합니다.
+- **Mechanical Chargepad**: 아래에서 축으로 돌립니다. 위에 올라선 플레이어의 인벤토리·갑옷·Curios 슬롯에 있는
+  전력 아이템과, Robit처럼 자체 배터리가 있는 개체를 충전합니다. Mekanism 아이템과 다른 모드의 FE 아이템을 모두
+  충전합니다. 충전 속도는 회전 속도에 비례해 1 RPM마다 틱당 64 FE(256 RPM에서 틱당 16,384 FE)이고, 여럿이
+  올라서면 나눠 받습니다. 서버 설정 `chargepadEnergyPerRpm`으로 바꿀 수 있습니다.
 
 ---
 
@@ -99,6 +104,7 @@ Mekanism 원본과 같고, 아래 표의 재료만 다릅니다. 모든 제작�
 | Solar Neutron Collector | Steel Casing → Reinforced Steel Casing |
 | Mechanical Crusher | Steel Casing → Reinforced Steel Casing |
 | Mechanical Sawmill | Steel Casing → Reinforced Steel Casing |
+| Mechanical Chargepad | 아랫줄 강철 2개 → Andesite Alloy |
 
 Mekanism 원본처럼 Mechanical Enricher → Purification Vibrator → Mechanical Injection Chamber 순서로, 앞 단계
 기계를 재료로 넣어 다음 기계를 만듭니다. Mechanical Reaction Chamber에도 Mechanical Enricher가 들어갑니다.
@@ -115,7 +121,7 @@ Mekanism 원본처럼 Mechanical Enricher → Purification Vibrator → Mechanic
 | Antiprotonic Nucleosynthesizer | 회전력으로 돌리는 것이 이 기계의 개념과 맞지 않음 |
 | Pigment Extractor, Pigment Mixer, Painting Machine | 대상에서 제외 |
 | Energy Cube, Radioactive Waste Barrel | 처리 기계가 아님 |
-| Digital Miner, Seismic Vibrator, Chargepad, Laser 계열, Teleporter | 이 모드의 개념과 맞지 않음 |
+| Digital Miner, Seismic Vibrator, Laser 계열, Teleporter | 이 모드의 개념과 맞지 않음 |
 | 멀티블록 전체 (Thermal Evaporation Plant, Induction Matrix, Boiler, Fission Reactor, SPS 등) | Mekanism 원본을 그대로 쓰면 됨 |
 
 ---

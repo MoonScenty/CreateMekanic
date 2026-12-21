@@ -5,6 +5,7 @@ import com.simibubi.create.foundation.data.CreateRegistrate;
 import com.tterrag.registrate.util.entry.BlockEntityEntry;
 
 import me.moonscenty.createmekanic.CreateMekanic;
+import me.moonscenty.createmekanic.content.chargepad.MechanicalChargepadBlockEntity;
 import me.moonscenty.createmekanic.content.chemistry.MechanicalChemistryInfuserBlockEntity;
 import me.moonscenty.createmekanic.content.chemistry.MechanicalChemistryInfuserRenderer;
 import me.moonscenty.createmekanic.content.crystallizer.MechanicalCrystallizerBlockEntity;
@@ -171,6 +172,12 @@ public class CMBlockEntityTypes {
             .visual(() -> SingleAxisRotatingVisual::shaft)
             .validBlocks(CMBlocks.MECHANICAL_SAWMILL)
             .renderer(() -> MechanicalSawmillRenderer::new)
+            .register();
+
+    /** 돌아가는 부분이 하우징 안에 가려 보이지 않으므로 그리는 것이 없다. */
+    public static final BlockEntityEntry<MechanicalChargepadBlockEntity> MECHANICAL_CHARGEPAD = REGISTRATE
+            .blockEntity("mechanical_chargepad", MechanicalChargepadBlockEntity::new)
+            .validBlocks(CMBlocks.MECHANICAL_CHARGEPAD)
             .register();
 
     public static void registerCapabilities(RegisterCapabilitiesEvent event) {

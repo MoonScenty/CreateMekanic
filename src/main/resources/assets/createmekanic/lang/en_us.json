@@ -68,5 +68,8 @@
   "block.createmekanic.mechanical_sawmill": "Mechanical Sawmill",
   "createmekanic.recipe.mechanical_sawing": "Mechanical Sawing",
 
+  "block.createmekanic.mechanical_chargepad": "Mechanical Chargepad",
+  "createmekanic.gui.mechanical_chargepad.rate": "Charging rate",
+
   "block.createmekanic.reinforced_steel_casing": "Reinforced Steel Casing"
 }
