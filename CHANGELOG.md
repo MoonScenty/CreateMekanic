@@ -1,6 +1,6 @@
 # 변경 기록
 
-## 다음 버전
+## 1.2.0
 
 - Mekanism Antiprotonic Nucleosynthesizer에 대응하는 Mechanical Nucleosynthesizer를 추가했습니다. Basin 위에 놓는
   Vat이고, 가압 튜브로 넣은 반물질로 Basin의 아이템을 가공합니다. JEI에 레시피 화면이 있습니다.
