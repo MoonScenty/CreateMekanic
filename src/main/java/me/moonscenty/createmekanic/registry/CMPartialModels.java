@@ -42,6 +42,11 @@ public class CMPartialModels {
     public static final PartialModel MECHANICAL_INJECTION_CHAMBER_HEAD = block("mechanical_injection_chamber/head");
     public static final PartialModel MECHANICAL_INJECTION_CHAMBER_ARROWS = block("mechanical_injection_chamber/arrows");
 
+    /** Mechanical Nucleosynthesizer의 톱니바퀴, 헤드, 화살표. Injection Chamber와 모양이 같고 헤드 판 테두리만 다르다. */
+    public static final PartialModel MECHANICAL_NUCLEOSYNTHESIZER_COG = block("mechanical_nucleosynthesizer/cog");
+    public static final PartialModel MECHANICAL_NUCLEOSYNTHESIZER_HEAD = block("mechanical_nucleosynthesizer/head");
+    public static final PartialModel MECHANICAL_NUCLEOSYNTHESIZER_ARROWS = block("mechanical_nucleosynthesizer/arrows");
+
     /** Mechanical Reaction Chamber를 가로지르는 축. X축 기준으로 그려져 있다. */
     public static final PartialModel MECHANICAL_REACTION_CHAMBER_SHAFT = block("mechanical_reaction_chamber/shaft");
 

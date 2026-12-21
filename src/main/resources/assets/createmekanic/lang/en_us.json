@@ -69,7 +69,10 @@
   "createmekanic.recipe.mechanical_sawing": "Mechanical Sawing",
 
   "block.createmekanic.mechanical_chargepad": "Mechanical Chargepad",
-  "createmekanic.gui.mechanical_chargepad.rate": "Charging rate",
+  "createmekanic.gui.mechanical_chargepad.rate": "Charging rate",
+
+  "block.createmekanic.mechanical_nucleosynthesizer": "Mechanical Nucleosynthesizer",
+  "createmekanic.recipe.nucleosynthesizing": "Mechanical Nucleosynthesizing",
 
   "block.createmekanic.reinforced_steel_casing": "Reinforced Steel Casing"
 }

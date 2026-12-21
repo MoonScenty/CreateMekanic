@@ -47,6 +47,7 @@ Minecraft 1.21.1 · NeoForge 21.1.219 이상 ·
 | Mechanical Crusher | Crusher | Create Millstone을 옮긴 것 | 4 |
 | Mechanical Sawmill | Precision Sawmill | Create Mechanical Saw를 옮긴 것. 항상 위를 보고 가공만 함 | 4 |
 | Mechanical Chargepad | Chargepad | 낮은 발판. 위에 올라선 플레이어와 Robit을 충전 | 8 |
+| Mechanical Nucleosynthesizer | Antiprotonic Nucleosynthesizer | Basin 위의 Vat. 반물질 탱크 내장 | 16 |
 
 이름이 Mekanism 블록과 겹치는 기계는 `Mechanical`을 붙이거나 이름을 바꿨습니다.
 
@@ -62,6 +63,9 @@ Minecraft 1.21.1 · NeoForge 21.1.219 이상 ·
   전력 아이템과, Robit처럼 자체 배터리가 있는 개체를 충전합니다. Mekanism 아이템과 다른 모드의 FE 아이템을 모두
   충전합니다. 충전 속도는 회전 속도에 비례해 1 RPM마다 틱당 64 FE(256 RPM에서 틱당 16,384 FE)이고, 여럿이
   올라서면 나눠 받습니다. 서버 설정 `chargepadEnergyPerRpm`으로 바꿀 수 있습니다.
+- **Mechanical Nucleosynthesizer**: Mechanical Injection Chamber와 같은 방식입니다. 아래 Basin의 아이템에 탱크의
+  반물질을 써서 가공하고, 반물질은 가압 튜브로 넣습니다. 가공 시간은 Mekanism 레시피마다 정해진 시간을 따르며
+  회전이 빠를수록 짧아집니다.
 
 ---
 
@@ -105,6 +109,7 @@ Mekanism 원본과 같고, 아래 표의 재료만 다릅니다. 모든 제작�
 | Mechanical Crusher | Steel Casing → Reinforced Steel Casing |
 | Mechanical Sawmill | Steel Casing → Reinforced Steel Casing |
 | Mechanical Chargepad | 아랫줄 강철 2개 → Andesite Alloy |
+| Mechanical Nucleosynthesizer | Steel Casing → Reinforced Steel Casing |
 
 Mekanism 원본처럼 Mechanical Enricher → Purification Vibrator → Mechanical Injection Chamber 순서로, 앞 단계
 기계를 재료로 넣어 다음 기계를 만듭니다. Mechanical Reaction Chamber에도 Mechanical Enricher가 들어갑니다.
@@ -118,7 +123,6 @@ Mekanism 원본처럼 Mechanical Enricher → Purification Vibrator → Mechanic
 | Energized Smelter | 바닐라 제련 레시피만 쓰므로 Create Encased Fan의 Bulk Blasting·Bulk Smoking으로 대체 |
 | Formulaic Assemblicator | Create Mechanical Crafter로 대체 |
 | Electric Pump, Fluidic Plenisher | Create Mechanical Pump와 Hose Pulley로 대체 |
-| Antiprotonic Nucleosynthesizer | 회전력으로 돌리는 것이 이 기계의 개념과 맞지 않음 |
 | Pigment Extractor, Pigment Mixer, Painting Machine | 대상에서 제외 |
 | Energy Cube, Radioactive Waste Barrel | 처리 기계가 아님 |
 | Digital Miner, Seismic Vibrator, Laser 계열, Teleporter | 이 모드의 개념과 맞지 않음 |

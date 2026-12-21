@@ -71,5 +71,8 @@
   "block.createmekanic.mechanical_chargepad": "기계식 충전 패드",
   "createmekanic.gui.mechanical_chargepad.rate": "충전 속도",
 
+  "block.createmekanic.mechanical_nucleosynthesizer": "기계식 핵합성기",
+  "createmekanic.recipe.nucleosynthesizing": "기계식 핵합성",
+
   "block.createmekanic.reinforced_steel_casing": "강화 강철 케이싱"
 }

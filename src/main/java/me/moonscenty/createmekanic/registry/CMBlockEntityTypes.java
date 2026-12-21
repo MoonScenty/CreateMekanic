@@ -25,6 +25,8 @@ import me.moonscenty.createmekanic.content.injection.MechanicalInjectionChamberR
 import me.moonscenty.createmekanic.content.oxidizer.MechanicalOxidizerBlockEntity;
 import me.moonscenty.createmekanic.content.electrolyzer.MechanicalElectrolyzerBlockEntity;
 import me.moonscenty.createmekanic.content.electrolyzer.MechanicalElectrolyzerRenderer;
+import me.moonscenty.createmekanic.content.nucleosynthesizer.MechanicalNucleosynthesizerBlockEntity;
+import me.moonscenty.createmekanic.content.nucleosynthesizer.MechanicalNucleosynthesizerRenderer;
 import me.moonscenty.createmekanic.content.nutrition.NutritionalLiquidMixerBlockEntity;
 import me.moonscenty.createmekanic.content.nutrition.NutritionalLiquidMixerRenderer;
 import me.moonscenty.createmekanic.content.centrifuge.MechanicalIsotopicCentrifugeBlockEntity;
@@ -180,6 +182,12 @@ public class CMBlockEntityTypes {
             .validBlocks(CMBlocks.MECHANICAL_CHARGEPAD)
             .register();
 
+    public static final BlockEntityEntry<MechanicalNucleosynthesizerBlockEntity> MECHANICAL_NUCLEOSYNTHESIZER = REGISTRATE
+            .blockEntity("mechanical_nucleosynthesizer", MechanicalNucleosynthesizerBlockEntity::new)
+            .validBlocks(CMBlocks.MECHANICAL_NUCLEOSYNTHESIZER)
+            .renderer(() -> MechanicalNucleosynthesizerRenderer::new)
+            .register();
+
     public static void registerCapabilities(RegisterCapabilitiesEvent event) {
         MechanicalSawmillBlockEntity.registerCapabilities(event, MECHANICAL_SAWMILL.get());
         MechanicalCrusherBlockEntity.registerCapabilities(event, MECHANICAL_CRUSHER.get());
@@ -194,6 +202,7 @@ public class CMBlockEntityTypes {
         MechanicalCrystallizerBlockEntity.registerCapabilities(event, MECHANICAL_CRYSTALLIZER.get());
         MechanicalReactionChamberBlockEntity.registerCapabilities(event, MECHANICAL_REACTION_CHAMBER.get());
         MechanicalInjectionChamberBlockEntity.registerCapabilities(event, MECHANICAL_INJECTION_CHAMBER.get());
+        MechanicalNucleosynthesizerBlockEntity.registerCapabilities(event, MECHANICAL_NUCLEOSYNTHESIZER.get());
         PurificationVibratorBlockEntity.registerCapabilities(event, PURIFICATION_VIBRATOR.get());
         MechanicalMetallurgicInfuserBlockEntity.registerCapabilities(event, MECHANICAL_METALLURGIC_INFUSER.get());
         MechanicalCombinerBlockEntity.registerCapabilities(event, MECHANICAL_COMBINER.get());

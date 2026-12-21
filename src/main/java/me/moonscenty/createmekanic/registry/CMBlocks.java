@@ -26,6 +26,7 @@ import me.moonscenty.createmekanic.content.infuser.MechanicalMetallurgicInfuserB
 import me.moonscenty.createmekanic.content.injection.MechanicalInjectionChamberBlock;
 import me.moonscenty.createmekanic.content.oxidizer.MechanicalOxidizerBlock;
 import me.moonscenty.createmekanic.content.electrolyzer.MechanicalElectrolyzerBlock;
+import me.moonscenty.createmekanic.content.nucleosynthesizer.MechanicalNucleosynthesizerBlock;
 import me.moonscenty.createmekanic.content.nutrition.NutritionalLiquidMixerBlock;
 import me.moonscenty.createmekanic.content.centrifuge.MechanicalIsotopicCentrifugeBlock;
 import me.moonscenty.createmekanic.content.solar.SolarNeutronCollectorBlock;
@@ -368,6 +369,22 @@ public class CMBlocks {
             .addLayer(() -> RenderType::cutoutMipped)
             .transform(CMStress.setImpact(8.0))
             .item()
+            .build()
+            .register());
+
+    /**
+     * Mekanism: Antiprotonic Nucleosynthesizer. Mechanical Injection Chamber처럼 Basin 위의 Vat이고, 탱크에 반물질을
+     * 받는다. 원본이 Mekanism 최상위 기계이므로 응력도 이 모드에서 가장 무거운 등급이다. 이름은 Mekanism 원본과
+     * 겹치지 않게 바꿨다.
+     */
+    public static final BlockEntry<MechanicalNucleosynthesizerBlock> MECHANICAL_NUCLEOSYNTHESIZER = register(REGISTRATE
+            .block("mechanical_nucleosynthesizer", MechanicalNucleosynthesizerBlock::new)
+            .initialProperties(SharedProperties::stone)
+            .properties(p -> p.mapColor(MapColor.COLOR_PURPLE)
+                    .noOcclusion()
+                    .sound(SoundType.NETHERITE_BLOCK))
+            .transform(CMStress.setImpact(16.0))
+            .item(AssemblyOperatorBlockItem::new)
             .build()
             .register());
 

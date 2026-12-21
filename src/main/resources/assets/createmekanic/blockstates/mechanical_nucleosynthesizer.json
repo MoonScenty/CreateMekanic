@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "createmekanic:block/mechanical_nucleosynthesizer/block"
+    }
+  }
+}
