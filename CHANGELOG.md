@@ -1,6 +1,6 @@
 # 변경 기록
 
-## 다음 버전
+## 1.1.0
 
 - Mekanism Chargepad에 대응하는 Mechanical Chargepad를 추가했습니다. 아래에서 축으로 돌리면 위에 올라선 플레이어와
   Robit을 충전하고, 충전 속도는 회전 속도에 비례합니다.
